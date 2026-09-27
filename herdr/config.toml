@@ -1,15 +1,31 @@
 onboarding = false
 [theme]
 # The shared theme controller changes `name` and reloads Herdr. Keeping
-# auto_switch off avoids inferring a semantic mode from OSC background colour.
-name = "dracula"
+# auto_switch off avoids inferring a semantic mode from OSC background colour:
+# WezTerm already knows the semantic mode, so it is pushed in rather than guessed.
+#
+# `name` is whichever of the pair below matches the mode the controller last
+# applied. Dracula ships no light variant, so the light side is Catppuccin Latte —
+# the same pairing wezterm.lua and nvim use.
+name = "catppuccin-latte"
 auto_switch = false
 dark_name = "dracula"
-light_name = "dracula"
+light_name = "catppuccin-latte"
 
 [theme.custom]
-# Dracula's darker chrome keeps navigation distinct from terminal panes.
-panel_bg = "#21222c"
+# All three are rewritten per mode by the theme controller. They have to be,
+# because these tokens are global: Herdr has no `[theme.custom.light]` section
+# (it is rejected as an unknown key, and `herdr config check` failing makes the
+# controller refuse the whole config), so a value set for one mode would
+# otherwise apply to the other as well.
+#
+# Chrome sits one luminance step away from the pane background so navigation
+# stays distinct from content. `text` and `subtext0` are pushed past their
+# theme defaults in light mode, where Latte's own subtext0 missed AA for body
+# text at 4.37:1.
+panel_bg = "#dce0e8"
+text = "#2e3145"
+subtext0 = "#494c66"
 
 [keys]
 prefix = "ctrl+b"
@@ -68,7 +84,10 @@ sidebar_max_width = 34
 # was copied. Ctrl+C (or Cmd+C when the host forwards it) still copies.
 copy_on_select = false
 
-# Dracula purple for highlights, borders, and the active tab.
+# The mode's warm accent for highlights, borders, and the active tab. Rewritten
+# by the theme controller alongside the `[theme.custom]` tokens. Latte's own peach
+# (#fe640b) is not usable here: at 2.64:1 on the pane background it misses the 3:1
+# an accent needs, so light mode uses a darkened orange instead.
 #
 # Herdr accepts an accent in two places: here, and as a `[theme.custom].accent`
 # token. Which one wins is not observable through the CLI or the API, so the
@@ -76,7 +95,7 @@ copy_on_select = false
 # correct, and if it is not, the theme's own per-flavour accent applies, which
 # is correct by construction. Setting the token as well would only reintroduce
 # a second value to keep in sync.
-accent = "#bd93f9"
+accent = "#c2410c"
 
 [ui.toast]
 delivery = "system"
@@ -88,7 +107,7 @@ delay_seconds = 3
 enabled = true
 
 # Keep both sidebar lists compact. Do not pin token colours here so Herdr's
-# contextual styles continue to follow Dracula.
+# contextual styles continue to follow whichever theme is active.
 [ui.sidebar.spaces]
 row_gap = 0
 rows = [["state_icon", "workspace"], ["branch", "git_status"]]

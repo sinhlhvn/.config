@@ -2,65 +2,13 @@
   "version": 3,
   "workspaces": [
     {
-      "id": "w13",
-      "custom_name": "websocket",
-      "identity_cwd": "/Users/sinhlhvn/Developer/websocket",
-      "public_pane_numbers": {
-        "2": 2,
-        "1": 1
-      },
-      "next_public_pane_number": 3,
-      "public_tab_numbers": [
-        1,
-        2
-      ],
-      "next_public_tab_number": 3,
-      "tabs": [
-        {
-          "custom_name": null,
-          "layout": {
-            "Pane": 1
-          },
-          "panes": {
-            "1": {
-              "cwd": "/Users/sinhlhvn/Developer/websocket"
-            }
-          },
-          "zoomed": false,
-          "focused": 1,
-          "root_pane": 1
-        },
-        {
-          "custom_name": "2.claude",
-          "layout": {
-            "Pane": 2
-          },
-          "panes": {
-            "2": {
-              "cwd": "/Users/sinhlhvn/Developer/websocket",
-              "agent_session": {
-                "source": "herdr:claude",
-                "agent": "claude",
-                "kind": "id",
-                "value": "b2c02524-2329-4bc3-8ba6-556b7f282d28"
-              }
-            }
-          },
-          "zoomed": false,
-          "focused": 2,
-          "root_pane": 2
-        }
-      ],
-      "active_tab": 0
-    },
-    {
       "id": "w14",
       "custom_name": "config",
-      "identity_cwd": "/Users/sinhlhvn/.config/wezterm",
+      "identity_cwd": "/Users/sinhlhvn/.config",
       "public_pane_numbers": {
-        "4": 2,
+        "5": 3,
         "3": 1,
-        "5": 3
+        "4": 2
       },
       "next_public_pane_number": 4,
       "public_tab_numbers": [
@@ -77,7 +25,7 @@
           },
           "panes": {
             "3": {
-              "cwd": "/Users/sinhlhvn/.config/wezterm"
+              "cwd": "/Users/sinhlhvn/.config"
             }
           },
           "zoomed": false,
@@ -96,7 +44,7 @@
                 "source": "herdr:claude",
                 "agent": "claude",
                 "kind": "id",
-                "value": "0f071e96-ed6a-42ab-a19f-548a4b5e7a40"
+                "value": "a8ab7b22-d57d-4f34-a9c2-e7ad2384f707"
               }
             }
           },
@@ -111,7 +59,7 @@
           },
           "panes": {
             "5": {
-              "cwd": "/Users/sinhlhvn/.config/wezterm"
+              "cwd": "/Users/sinhlhvn/Developer/websocket"
             }
           },
           "zoomed": false,
@@ -120,10 +68,62 @@
         }
       ],
       "active_tab": 0
+    },
+    {
+      "id": "w15",
+      "custom_name": "websocket",
+      "identity_cwd": "/Users/sinhlhvn/Developer/websocket",
+      "public_pane_numbers": {
+        "6": 1,
+        "7": 2
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1,
+        2
+      ],
+      "next_public_tab_number": 3,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 6
+          },
+          "panes": {
+            "6": {
+              "cwd": "/Users/sinhlhvn/Developer/websocket"
+            }
+          },
+          "zoomed": false,
+          "focused": 6,
+          "root_pane": 6
+        },
+        {
+          "custom_name": "2.claude",
+          "layout": {
+            "Pane": 7
+          },
+          "panes": {
+            "7": {
+              "cwd": "/Users/sinhlhvn/Developer/websocket",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "b4013159-9a87-405b-bbd7-7426e4f537b6"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 7,
+          "root_pane": 7
+        }
+      ],
+      "active_tab": 0
     }
   ],
-  "active": 1,
-  "selected": 1,
+  "active": 0,
+  "selected": 0,
   "sidebar_width": 34,
   "sidebar_section_split": 0.5,
   "collapsed_space_keys": []

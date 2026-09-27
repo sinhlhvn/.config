@@ -3,12 +3,26 @@ local config = wezterm.config_builder()
 local theme_controller = wezterm.home_dir .. "/.config/theme/apply-theme"
 local theme_state_dir = (os.getenv("XDG_STATE_HOME") or (wezterm.home_dir .. "/.local/state")) .. "/terminal-theme"
 
--- Font: prefer a Nerd Font for icons in shells/editors, fall back gracefully.
-config.font = wezterm.font_with_fallback({
-  { family = "JetBrains Mono", weight = "Regular" },
-  { family = "Symbols Nerd Font Mono", weight = "Regular" },
-  "Apple Color Emoji",
-})
+-- Font. Only the stem weight changes with appearance (see `themes[mode].render`),
+-- because dark-on-light glyphs read optically thinner than light-on-dark ones,
+-- which bloom instead.
+--
+-- Weight is the only lever that is safe to move per mode: measured with
+-- `wezterm ls-fonts`, JetBrains Mono's cell advance at 14pt is 8.40625px under
+-- `freetype_load_target = "Light"` and 8px under "Normal", identically for
+-- Regular and Medium. So the hinting target sets the grid and the weight does
+-- not — varying the target per mode would resize every cell and reflow the whole
+-- window on each toggle, which is why it stays pinned below.
+--
+--- @param weight string JetBrains Mono weight for the body text
+local function body_font(weight)
+  return wezterm.font_with_fallback({
+    { family = "JetBrains Mono", weight = weight },
+    { family = "Symbols Nerd Font Mono", weight = "Regular" },
+    "Apple Color Emoji",
+  })
+end
+
 config.font_size = 14.0
 config.line_height = 1.1
 config.cell_width = 1.0
@@ -17,7 +31,10 @@ config.freetype_load_target = "Light"
 config.freetype_render_target = "Normal"
 
 -- Keep the palette exact: without this, bold text is remapped to the bright
--- ANSI colours and washes out Dracula's carefully-tuned contrast.
+-- ANSI colours. That washes out Dracula's tuned contrast in dark mode, and in
+-- light mode it is worse than washed out: the bright variants are *lighter*, so
+-- bold text on a near-white background loses contrast exactly where a theme
+-- meant to add emphasis.
 config.bold_brightens_ansi_colors = "No"
 
 -- Undercurls/underlines from LSP diagnostics: thicker and pushed off the
@@ -34,7 +51,11 @@ config.send_composed_key_when_left_alt_is_pressed = false
 --
 -- One table per appearance so the tab bar, window frame, cursor, selection and
 -- command palette all move together. Anything not listed here comes from the
--- Dracula scheme itself.
+-- scheme itself.
+--
+-- `palette` is the same set of role names in both modes, so every consumer below
+-- is written once. `render` holds the settings that are not colours but still
+-- have to change with appearance — see the comments on each field.
 -- ---------------------------------------------------------------------------
 local themes = {
   dark = {
@@ -54,10 +75,24 @@ local themes = {
       cursor_fg = "#282a36",
       compose = "#ff79c6",
     },
+    render = {
+      -- Light-on-dark strokes bloom, so the lighter stem keeps glyphs from
+      -- looking fattened at 14pt.
+      font_weight = "Regular",
+      -- A translucent dark canvas still reads: the blur behind it is darker
+      -- than the text either way, so contrast survives the transparency.
+      window_background_opacity = 0.96,
+      macos_window_background_blur = 20,
+      -- Dim an unfocused split by darkening it toward the dark background.
+      inactive_pane_hsb = { saturation = 0.9, brightness = 0.7 },
+    },
   },
   light = {
     -- Dracula ships no light variant, so the light side is Catppuccin Latte;
-    -- its palette roles line up one-for-one with the names used below.
+    -- its palette roles line up one-for-one with the names used below. Latte is
+    -- also the only one of the obvious candidates whose body text clears 7:1 on
+    -- its own background (7.06:1, vs 4.52:1 for Tokyo Night Day), and its
+    -- base/mantle/crust/surface ladder gives monotonic steps for chrome.
     scheme = "Catppuccin Latte",
     palette = {
       base = "#eff1f5",
@@ -66,13 +101,31 @@ local themes = {
       surface0 = "#ccd0da",
       surface1 = "#bcc0cc",
       surface2 = "#acb0be",
-      overlay0 = "#9ca0b0",
-      subtext0 = "#6c6f85",
+      -- Not Latte's own `overlay0` (#9ca0b0): these two roles only ever carry
+      -- chrome *text* (inactive tabs, the new-tab button, the inactive title
+      -- bar), and #9ca0b0 lands at 2.1:1 on `mantle` — unreadable. Shifted one
+      -- step darker each, to 4.1:1 and 5.1:1, keeping the step between them.
+      overlay0 = "#6c6f85",
+      subtext0 = "#5c5f77",
       text = "#4c4f69",
       accent = "#8839ef",
       cursor = "#4c4f69",
       cursor_fg = "#eff1f5",
       compose = "#ea76cb",
+    },
+    render = {
+      -- Dark-on-light strokes thin out instead of blooming; one weight step up
+      -- restores the stem density at the same cell size.
+      font_weight = "Medium",
+      -- Opaque on purpose. Blur composites the desktop *behind* near-white
+      -- chrome, which can only ever lift the background luminance and eat into
+      -- the 7:1 text contrast that is the whole reason to run light mode.
+      window_background_opacity = 1.0,
+      macos_window_background_blur = 0,
+      -- Inverted from dark mode: darkening an unfocused split on a near-white
+      -- canvas makes it heavier, i.e. *more* prominent. Desaturate and lift
+      -- instead, so inactive panes recede toward the background.
+      inactive_pane_hsb = { saturation = 0.75, brightness = 1.06 },
     },
   },
 }
@@ -108,9 +161,18 @@ end
 local function theme_settings(mode)
   local t = themes[mode]
   local p = t.palette
+  local r = t.render
 
   return {
     color_scheme = t.scheme,
+
+    -- Non-colour appearance settings. These are plain config keys, so they ride
+    -- the same per-window override path as the palette and the toggle stays a
+    -- single atomic `set_config_overrides`.
+    font = body_font(r.font_weight),
+    window_background_opacity = r.window_background_opacity,
+    macos_window_background_blur = r.macos_window_background_blur,
+    inactive_pane_hsb = r.inactive_pane_hsb,
 
     colors = {
       -- Keep terminal defaults explicit. Full-screen TUIs inherit/query these
@@ -240,15 +302,11 @@ config.initial_cols = 140
 config.initial_rows = 40
 config.window_decorations = "RESIZE"
 config.window_padding = { left = 12, right = 12, top = 8, bottom = 8 }
--- Keep enough opacity for text-heavy TUIs while letting macOS blur add a
--- restrained sense of depth behind the terminal canvas.
-config.window_background_opacity = 0.96
-config.macos_window_background_blur = 20
 config.adjust_window_size_when_changing_font_size = false
 config.native_macos_fullscreen_mode = true
 
--- Dim wezterm's own unfocused splits. Harmless when herdr owns the layout.
-config.inactive_pane_hsb = { saturation = 0.9, brightness = 0.7 }
+-- Opacity, blur and unfocused-split dimming are all per-appearance and live in
+-- `themes[mode].render`; setting them here too would only fight the overrides.
 
 -- A flat tab strip matches Herdr's terminal-native chrome and avoids stacking
 -- a macOS-style title bar above another workspace/tab hierarchy.

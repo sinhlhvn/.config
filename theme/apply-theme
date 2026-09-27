@@ -41,19 +41,40 @@ else
   rm -f "$state_root/override"
 fi
 
-# Keep Herdr and Neovim on Dracula while WezTerm continues tracking the saved
-# appearance mode internally.
-theme_name="dracula"
-panel_bg="#21222c"
-accent="#bd93f9"
+# One palette per appearance, matching wezterm.lua and nvim/lua/plugins/
+# colorscheme.lua: Dracula for dark, Catppuccin Latte for light (Dracula ships no
+# light variant). `panel_bg` is the sidebar/tab chrome, held one luminance step
+# away from the pane background in both modes so navigation stays distinct from
+# content; `accent` is the same semantic purple on each side.
+#
+# `text` and `subtext0` have to be listed per mode even where they only restate
+# the theme's own values: Herdr's `[theme.custom]` tokens are global, with no
+# `[theme.custom.light]` equivalent (that key is rejected outright), so anything
+# set for one mode would otherwise bleed into the other. Light's #2e3145 on
+# Dracula's background is 1.11:1 — invisible.
+if [[ "$mode" == "light" ]]; then
+  theme_name="catppuccin-latte"
+  panel_bg="#dce0e8" # Latte crust: 1.17:1 off the pane bg, text still 6.0:1 on it
+  accent="#c2410c"   # 4.58:1 on the pane bg. Latte's own peach is 2.64:1 and fails
+  text="#2e3145"     # 11.31:1, deliberately harder than Latte's default 7.06:1
+  subtext0="#494c66" # 7.40:1, up from Latte's 4.37:1 which missed AA for body text
+else
+  theme_name="dracula"
+  panel_bg="#21222c"
+  accent="#ffb86c"   # Dracula orange, the warm counterpart to light's #c2410c
+  text="#f8f8f2"     # Dracula's own values: the dark side is unchanged, these are
+  subtext0="#bfbfbf" # only spelled out because the tokens are not mode-scoped
+fi
 
 herdr_config="${HERDR_CONFIG_PATH:-$HOME/.config/herdr/config.toml}"
 if [[ -f "$herdr_config" ]] && command -v herdr >/dev/null 2>&1; then
   candidate="$(mktemp "${herdr_config}.theme.XXXXXX")" || exit 1
-  awk -v theme="$theme_name" -v panel="$panel_bg" -v accent="$accent" '
+  awk -v theme="$theme_name" -v panel="$panel_bg" -v accent="$accent" \
+      -v txt="$text" -v sub0="$subtext0" '
     BEGIN {
       in_theme = 0; in_custom = 0; in_ui = 0
       changed_theme = 0; changed_panel = 0; changed_accent = 0
+      changed_text = 0; changed_subtext = 0
     }
     /^\[theme\][[:space:]]*$/ { in_theme = 1; in_custom = 0; in_ui = 0 }
     /^\[theme\.custom\][[:space:]]*$/ { in_theme = 0; in_custom = 1; in_ui = 0 }
@@ -77,13 +98,25 @@ if [[ -f "$herdr_config" ]] && command -v herdr >/dev/null 2>&1; then
       changed_panel = 1
       next
     }
+    in_custom && /^[[:space:]]*text[[:space:]]*=/ {
+      print "text = \"" txt "\""
+      changed_text = 1
+      next
+    }
+    in_custom && /^[[:space:]]*subtext0[[:space:]]*=/ {
+      print "subtext0 = \"" sub0 "\""
+      changed_subtext = 1
+      next
+    }
     in_ui && /^[[:space:]]*accent[[:space:]]*=/ {
       print "accent = \"" accent "\""
       changed_accent = 1
       next
     }
     { print }
-    END { if (!changed_theme || !changed_panel || !changed_accent) exit 42 }
+    END {
+      if (!changed_theme || !changed_panel || !changed_accent || !changed_text || !changed_subtext) exit 42
+    }
   ' "$herdr_config" >"$candidate"
   awk_status=$?
 
@@ -122,8 +155,11 @@ if command -v herdr >/dev/null 2>&1 && command -v jq >/dev/null 2>&1; then
   wait
 
   # Scope updates to Neovim processes that are foreground applications in this
-  # Herdr session. Dracula is dark-only, so keep Neovim's background semantic
-  # fixed even if macOS reports a light appearance.
+  # Herdr session. `:ThemeMode` is defined in nvim/lua/plugins/colorscheme.lua and
+  # takes the semantic mode, which is the only thing that crosses this boundary;
+  # it maps the mode to a scheme. Deliberately not `set background=`: Dracula
+  # forces that option back to "dark" whenever anything sets it to "light", so
+  # the editor would flicker and revert.
   if command -v nvim >/dev/null 2>&1; then
     socket_root="${TMPDIR%/}/nvim.${USER}"
     for process_file in "$process_root"/*.json(N); do
@@ -141,7 +177,7 @@ if command -v herdr >/dev/null 2>&1 && command -v jq >/dev/null 2>&1; then
             for socket in "$socket_root"/*/nvim."$server_pid".*(N); do
               locked="$(nvim --server "$socket" --remote-expr 'get(g:, "theme_lock", v:false)' 2>/dev/null)" || continue
               [[ "$locked" == "1" ]] && continue
-              nvim --server "$socket" --remote-expr "execute('set background=dark')" >/dev/null 2>&1 || true
+              nvim --server "$socket" --remote-expr "execute('ThemeMode $mode')" >/dev/null 2>&1 || true
             done
           done
         done

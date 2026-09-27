@@ -1,3 +1,41 @@
+-- Dark and light are two different colorschemes, not one scheme with a flipped
+-- `background`: Dracula ships no light variant. The pairing (Dracula / Catppuccin
+-- Latte) is the same one `~/.config/wezterm/wezterm.lua` and the Herdr config use,
+-- so a mode switch moves the terminal, the multiplexer chrome and the editor to
+-- the same palette.
+--
+-- Latte earns the light slot on contrast: its body text is 7.06:1 on its own
+-- background, against 4.52:1 for Tokyo Night Day and 6.66:1 for Rose Pine Dawn.
+local schemes = { dark = "dracula", light = "catppuccin-latte" }
+
+--- Which scheme the current `background` calls for.
+local function scheme_for_background()
+  return schemes[vim.o.background] or schemes.dark
+end
+
+-- Latte roles used by the overrides below, spelled out so the intent of each
+-- choice is visible at the point of use.
+--
+-- `text`, `subtext0` and `accent` deliberately depart from stock Latte, and match
+-- the values `~/.config/herdr/config.toml` uses for the same three roles so the
+-- editor and the multiplexer chrome agree:
+--
+--   text     #2e3145  11.31:1 on base, against Latte's own 7.06:1
+--   subtext0 #494c66   7.40:1, up from 4.37:1 — stock Latte missed AA here
+--   accent   #c2410c   4.58:1; Latte's peach (#fe640b) is 2.64:1 and fails 3:1
+local latte = {
+  base = "#eff1f5",
+  mantle = "#e6e9ef",
+  surface0 = "#ccd0da",
+  surface1 = "#bcc0cc",
+  overlay0 = "#9ca0b0",
+  overlay1 = "#8c8fa1",
+  subtext0 = "#494c66",
+  text = "#2e3145",
+  accent = "#c2410c",
+  pink = "#ea76cb",
+}
+
 return {
   {
     "Mofiqul/dracula.nvim",
@@ -14,14 +52,30 @@ return {
         WinSeparator = { fg = "#44475a" },
         NormalFloat = { bg = "NONE" },
         FloatBorder = { fg = "#6272a4", bg = "NONE" },
-        FloatTitle = { fg = "#bd93f9", bg = "NONE", bold = true },
+        -- Dracula orange, not its purple: the accent role is warm in both modes
+        -- now, matching `[ui].accent` in ~/.config/herdr/config.toml. 8.36:1 here,
+        -- up from 5.90:1.
+        FloatTitle = { fg = "#ffb86c", bg = "NONE", bold = true },
 
         Pmenu = { bg = "#21222c", fg = "#f8f8f2" },
         PmenuSel = { bg = "#44475a", bold = true },
 
         CursorLine = { bg = "#44475a" },
-        CursorLineNr = { fg = "#bd93f9", bold = true },
+        CursorLineNr = { fg = "#ffb86c", bold = true },
         LineNr = { fg = "#6272a4" },
+
+        -- Bracket-depth palette, shared with the indent guides via the
+        -- `rainbow` list in `lua/plugins/ui-color.lua`. Seven Dracula hues, no
+        -- two adjacent steps closer than a full hue apart. `Blue` is Dracula's
+        -- cyan (its actual blue, #6272a4, is the comment colour and vanishes),
+        -- and `Pink` is a group of ours, not one of the plugin's stock seven.
+        RainbowDelimiterRed = { fg = "#ff5555" },
+        RainbowDelimiterOrange = { fg = "#ffb86c" },
+        RainbowDelimiterYellow = { fg = "#f1fa8c" },
+        RainbowDelimiterGreen = { fg = "#50fa7b" },
+        RainbowDelimiterBlue = { fg = "#8be9fd" },
+        RainbowDelimiterViolet = { fg = "#bd93f9" },
+        RainbowDelimiterPink = { fg = "#ff79c6" },
 
         DiagnosticUnderlineError = { undercurl = true, sp = "#ff5555" },
         DiagnosticUnderlineWarn = { undercurl = true, sp = "#f1fa8c" },
@@ -31,10 +85,115 @@ return {
       },
     },
   },
+
+  -- LazyVim already installs catppuccin (lazy, with its integration list and
+  -- undercurl LSP styles). This only pins the flavour and the handful of groups
+  -- that have to differ from the dark side.
+  {
+    "catppuccin/nvim",
+    name = "catppuccin",
+    priority = 1000,
+    opts = {
+      flavour = "latte",
+      background = { light = "latte", dark = "mocha" },
+      -- Opaque, unlike the Dracula side. WezTerm runs light mode at opacity 1.0
+      -- precisely because blur lifts a near-white background's luminance and eats
+      -- the text contrast; a transparent editor on top would undo that.
+      transparent_background = false,
+      show_end_of_buffer = false,
+      styles = { comments = { "italic" } },
+      -- Redefine the palette rather than restating these two in every highlight
+      -- group that happens to use them: `color_overrides` feeds the whole theme,
+      -- so anything deriving from `text` or `subtext0` moves with them.
+      color_overrides = {
+        latte = {
+          text = latte.text,
+          subtext0 = latte.subtext0,
+        },
+      },
+      -- Deep-merged into LazyVim's integration list. Supplies six of the seven
+      -- `RainbowDelimiter*` groups from Latte's own palette; `Pink` is ours and
+      -- is defined below.
+      integrations = { rainbow_delimiters = true },
+      -- Keyed by flavour, not `custom_highlights` (which is an alias for
+      -- `highlight_overrides.all`): these are hand-picked Latte values and would
+      -- otherwise be painted over Mocha too if it ever loaded.
+      highlight_overrides = {
+        latte = {
+          -- Floats invert the dark-mode treatment: there they are transparent and
+          -- read as a hole in the canvas, here they need their own opaque fill to
+          -- lift off a bright background. `mantle` is one luminance step down from
+          -- `base`, which is enough separation without drawing a box.
+          NormalFloat = { bg = latte.mantle },
+          FloatBorder = { fg = latte.overlay1, bg = latte.mantle },
+          FloatTitle = { fg = latte.accent, bg = latte.mantle, bold = true },
+
+          Pmenu = { bg = latte.mantle, fg = latte.text },
+          PmenuSel = { bg = latte.surface1, bold = true },
+
+          -- Split borders want ~3:1 to read as structure. Latte's `surface`
+          -- shades sit near 1.8:1 on `base` and disappear.
+          WinSeparator = { fg = latte.overlay0 },
+
+          -- `surface0` rather than a tint of `base`: a light cursorline needs a
+          -- bigger luminance delta than a dark one to register at all.
+          CursorLine = { bg = latte.surface0 },
+          CursorLineNr = { fg = latte.accent, bold = true },
+          LineNr = { fg = latte.overlay0 },
+          Comment = { fg = latte.subtext0, italic = true },
+
+          -- The seventh step of the bracket-depth rotation; the other six come
+          -- from the `rainbow_delimiters` integration above.
+          RainbowDelimiterPink = { fg = latte.pink },
+        },
+      },
+    },
+  },
+
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "dracula",
+      -- A function, so the first colorscheme already matches whatever
+      -- `background` startup settled on (Neovim queries the terminal via OSC 11,
+      -- and `~/.config/theme/apply-theme` pushes the mode explicitly).
+      --
+      -- LazyVim *calls* a function `colorscheme` and discards the result, so this
+      -- has to apply the scheme itself rather than just name it.
+      colorscheme = function()
+        vim.cmd.colorscheme(scheme_for_background())
+      end,
     },
+    -- The runtime switch, driven by `~/.config/theme/apply-theme` over Neovim's
+    -- RPC socket. It is a colorscheme change that happens to move `background`
+    -- with it, not the reverse: setting `background` alone cannot work, because
+    -- Dracula re-sources itself and forces the option back to "dark" whenever
+    -- anything sets it to "light", so the editor would flicker and revert.
+    init = function()
+      vim.api.nvim_create_user_command("ThemeMode", function(cmd)
+        local want = schemes[cmd.args]
+        if not want then
+          return vim.notify("ThemeMode: expected dark or light", vim.log.levels.ERROR)
+        end
+        if want == vim.g.colors_name then
+          return
+        end
+        -- Before the scheme, not after. Catppuccin re-derives its flavour from
+        -- `background` when asked to reload the flavour it already has, so
+        -- `:colorscheme catppuccin-latte` while `background` still says "dark"
+        -- silently yields Mocha. Dracula resets the option on its way in, which
+        -- is what makes the dark direction correct too.
+        vim.o.background = cmd.args
+        local ok, err = pcall(vim.cmd.colorscheme, want)
+        if not ok then
+          vim.notify(("ThemeMode: could not load %s: %s"):format(want, err), vim.log.levels.WARN)
+        end
+      end, {
+        nargs = 1,
+        complete = function()
+          return { "dark", "light" }
+        end,
+        desc = "Switch the editor between the dark and light colorschemes",
+      })
+    end,
   },
 }
