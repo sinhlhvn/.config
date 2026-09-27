@@ -112,6 +112,16 @@ local function paste_image(picker)
   end)
 end
 
+-- Reveal the item under the cursor in Finder, with the file selected.
+-- The built-in `o` (explorer_open) shells out to `open <path>`, which launches
+-- the default app for a file instead of showing it in Finder.
+local function reveal_in_finder(_, item)
+  if not item then
+    return
+  end
+  vim.system({ "open", "-R", item.file })
+end
+
 -- Make git-ignored entries visually distinct instead of sharing the default
 -- NonText dimming with plain hidden files. Ignored files/dirs get their own
 -- muted colour + italics, and the git-status column keeps its `!`/ignore
@@ -140,9 +150,20 @@ return {
           -- Always show git-ignored files (and dotfiles) in the explorer.
           ignored = true,
           hidden = true,
-          actions = { explorer_paste_image = paste_image },
-          -- `p` is explorer_paste and `P` is toggle_preview, so use `gp`
-          win = { list = { keys = { ["gp"] = "explorer_paste_image" } } },
+          actions = {
+            explorer_paste_image = paste_image,
+            explorer_reveal_finder = reveal_in_finder,
+          },
+          -- `p` is explorer_paste and `P` is toggle_preview, so use `gp`;
+          -- `o` is explorer_open (system app), so reveal goes on `go`.
+          win = {
+            list = {
+              keys = {
+                ["gp"] = "explorer_paste_image",
+                ["go"] = "explorer_reveal_finder",
+              },
+            },
+          },
         },
       },
     },

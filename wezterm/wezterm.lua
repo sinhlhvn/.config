@@ -56,21 +56,23 @@ local themes = {
     },
   },
   light = {
-    scheme = "Dracula (Official)",
+    -- Dracula ships no light variant, so the light side is Catppuccin Latte;
+    -- its palette roles line up one-for-one with the names used below.
+    scheme = "Catppuccin Latte",
     palette = {
-      base = "#282a36",
-      mantle = "#21222c",
-      crust = "#191a21",
-      surface0 = "#343746",
-      surface1 = "#44475a",
-      surface2 = "#6272a4",
-      overlay0 = "#6272a4",
-      subtext0 = "#bfbfbf",
-      text = "#f8f8f2",
-      accent = "#bd93f9",
-      cursor = "#f8f8f2",
-      cursor_fg = "#282a36",
-      compose = "#ff79c6",
+      base = "#eff1f5",
+      mantle = "#e6e9ef",
+      crust = "#dce0e8",
+      surface0 = "#ccd0da",
+      surface1 = "#bcc0cc",
+      surface2 = "#acb0be",
+      overlay0 = "#9ca0b0",
+      subtext0 = "#6c6f85",
+      text = "#4c4f69",
+      accent = "#8839ef",
+      cursor = "#4c4f69",
+      cursor_fg = "#eff1f5",
+      compose = "#ea76cb",
     },
   },
 }
@@ -189,20 +191,26 @@ for k, v in pairs(theme_settings(initial_mode)) do
   config[k] = v
 end
 
+-- Which mode each window is currently showing. Derived state, but it cannot be
+-- read back off the window: overrides only carry config keys, and inferring the
+-- mode from `color_scheme` silently breaks whenever both modes name the same
+-- scheme (which is exactly how the toggle got stuck on light).
+local window_mode = {}
+
 local function apply_window_theme(window, mode)
   local overrides = window:get_config_overrides() or {}
   for k, v in pairs(theme_settings(mode)) do
     overrides[k] = v
   end
   window:set_config_overrides(overrides)
+  window_mode[window:window_id()] = mode
 end
 
 -- Manual toggle. The controller propagates the semantic mode to Herdr and to
 -- Neovim instances that belong to this Herdr server.
 local function toggle_theme(window)
-  local overrides = window:get_config_overrides() or {}
-  local current = overrides.color_scheme or themes[initial_mode].scheme
-  local next_mode = current == themes.dark.scheme and "light" or "dark"
+  local current = window_mode[window:window_id()] or initial_mode
+  local next_mode = current == "dark" and "light" or "dark"
   apply_window_theme(window, next_mode)
   wezterm.background_child_process({ theme_controller, next_mode, "--manual" })
 end
@@ -211,7 +219,10 @@ wezterm.on("toggle-theme", toggle_theme)
 -- Return to macOS-controlled appearance and clear the persisted override.
 local function use_system_theme(window)
   local mode = system_mode()
-  window:set_config_overrides({})
+  -- Not `set_config_overrides({})`: the base config was seeded with the mode
+  -- that was saved at load time, so clearing the overrides would leave the
+  -- window on the old manual theme until the next config reload.
+  apply_window_theme(window, mode)
   wezterm.background_child_process({ theme_controller, mode, "--auto" })
 end
 wezterm.on("use-system-theme", use_system_theme)

@@ -26,6 +26,10 @@ focus_agent      = "prefix+alt+1..9"
 goto             = "prefix+g"
 workspace_picker = "prefix+w"
 
+# tab ordering
+move_tab_previous = "prefix+shift+left"
+move_tab_next     = "prefix+shift+right"
+
 # worktree cho parallel agents
 new_worktree  = "prefix+shift+g"
 open_worktree = "prefix+shift+o"

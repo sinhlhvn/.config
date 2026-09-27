@@ -3,14 +3,14 @@ return {
     "stevearc/conform.nvim",
     opts = {
       formatters_by_ft = {
-        python = { "black" },
-        json = { "prettier" },
-        yaml = { "prettier" },
-        html = { "prettier" },
-        typescript = { "prettier" },
+        python = { "ruff_format" },
+        json = { "prettierd" },
+        yaml = { "prettierd" },
+        html = { "prettierd" },
+        typescript = { "prettierd" },
         -- lists are replaced, not merged, so repeat what lazyvim's lang.markdown extra sets
-        markdown = { "prettier", "markdownlint-cli2", "markdown-toc" },
-        xml = { "xmlformat" },
+        markdown = { "prettierd", "markdownlint-cli2", "markdown-toc" },
+        xml = { "xmlformatter" },
         http = { "kulala-fmt" },
       },
     },
