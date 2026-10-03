@@ -14541,3 +14541,1064 @@
 2026-09-27T06:35:29.604274Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
 2026-09-27T06:35:39.363093Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
 2026-09-27T06:35:44.367236Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:35:58.660539Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:36:03.665662Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:36:46.031780Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T06:36:46.031871Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:36:48.576035Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T06:36:50.367577Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:36:50.367656Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:36:55.373337Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:36:58.229021Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:36:59.663516Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:37:04.665683Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:37:08.430607Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T06:37:08.430645Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T06:40:02.227210Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:40:07.230308Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:40:13.339324Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:40:13.732706Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:40:18.736322Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:40:23.096505Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T06:40:23.096562Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T06:40:25.976713Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:40:30.981568Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:41:13.411568Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T06:41:13.411669Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:41:15.428990Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:41:15.429060Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:20.432309Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:41:39.488266Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:41:41.949243Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:41:41.949405Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:41:44.111810Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:44.144789Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:41:44.170702Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:44.198614Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:41:44.222440Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:44.239227Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:41:44.264550Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:44.280900Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:41:44.297460Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:44.322452Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:41:44.347434Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:47.066067Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:41:47.066234Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:48.842043Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:41:48.842082Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:41:51.186988Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:41:56.191224Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:43:36.970615Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:43:41.975082Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:44:03.401064Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:44:03.401135Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:44:05.341074Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T06:44:05.341240Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:44:06.943364Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:44:06.943502Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:44:08.942588Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T06:44:08.942751Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:44:11.212177Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T06:44:13.559335Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T06:44:16.836212Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:44:20.347501Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T06:44:23.031775Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T06:44:23.931343Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t3"
+2026-09-27T06:44:28.937028Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:44:31.171247Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:44:36.175161Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:45:00.648310Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:45:00.648514Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:45:05.652437Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:45:07.611493Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T06:45:33.680360Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T06:45:56.809321Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:46:01.813796Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:46:26.110434Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T06:46:26.110586Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:46:27.915631Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:46:27.915720Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:46:30.466099Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:46:35.469708Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:47:12.034185Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T06:47:13.900460Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:47:18.906233Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:54:19.021125Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:54:19.021214Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:54:20.687128Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T06:54:20.687208Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T06:54:23.395529Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T06:54:24.128198Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T06:54:27.805997Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T06:54:27.806118Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:54:30.802561Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:54:35.809482Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:57:39.322699Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T06:57:44.330085Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T06:59:22.219549Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T06:59:27.223644Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T07:04:02.248010Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:04:02.248097Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:04:04.377287Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:04:04.377368Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:04:09.381116Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T07:04:10.964738Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T07:04:10.964818Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T07:04:12.555774Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T07:04:17.558701Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T07:04:18.903599Z  INFO herdr::pane: agent changed pane=4 previous_agent=Some(Claude) agent=None pgid=Some(2318)
+2026-09-27T07:04:23.603561Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T07:04:31.472207Z  INFO herdr::pane: agent changed pane=4 previous_agent=None agent=Some(Claude) process=claude pgid=Some(13486)
+2026-09-27T07:04:37.301173Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T07:05:25.789361Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T07:05:25.789449Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T07:05:28.399674Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:05:29.287963Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:05:29.288097Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:05:34.291442Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T07:05:59.965638Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:05:59.965753Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:06:02.480175Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:06:02.480291Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:06:04.679895Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T07:06:09.683652Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T07:07:21.845918Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T07:07:21.846034Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T07:11:20.713103Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T07:11:20.713185Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T07:11:23.680192Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:11:25.716400Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=2
+2026-09-27T07:13:14.920645Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=8 rows=44 cols=172 scrollback_limit_bytes=10000000
+2026-09-27T07:13:14.926905Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=8 pid=15106
+2026-09-27T07:13:14.927547Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w16" pane_id=8
+2026-09-27T07:13:14.927569Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-27T07:13:14.927583Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w16" tab_id="w16:t1"
+2026-09-27T07:13:14.927597Z  INFO herdr::logging: workspace renamed event="workspace.rename" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-27T07:13:19.931674Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T07:14:58.993698Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:15:02.456485Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:15:11.152637Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:15:28.863404Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:19:25.551828Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:19:27.141892Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:19:27.142019Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T07:19:32.146332Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T07:19:45.850323Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T07:19:45.850393Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T07:19:47.673235Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T07:19:47.673279Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T07:19:51.329504Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:19:52.677185Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T07:19:58.552154Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T07:20:01.895011Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:20:01.895126Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T07:20:03.994280Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:20:08.998318Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T07:22:51.972323Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T07:23:08.723967Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T07:23:13.729050Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T07:26:32.304749Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:26:35.080329Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:26:35.080448Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:26:36.597353Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:26:36.597467Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:26:37.718495Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-27T07:26:37.718577Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w16" tab_id="w16:t1"
+2026-09-27T07:26:38.667860Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T07:26:38.668347Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T07:26:39.877904Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T07:26:39.877984Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T07:26:44.881970Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T07:30:07.023965Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T07:30:07.024039Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-09-27T07:30:12.027936Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T09:48:54.639099Z  INFO herdr::server::headless: client resize client_id=4 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-09-27T09:50:02.909942Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T09:50:07.913585Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T09:50:15.097642Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T09:50:15.097735Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T09:50:20.101623Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T09:52:09.841022Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:52:50.560989Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T09:52:50.561072Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T09:55:22.917851Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:55:26.373729Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:55:26.640037Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:55:28.348934Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:55:29.838027Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:55:31.592670Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:55:41.699659Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T09:55:41.699754Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T09:55:46.703722Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T09:55:55.232942Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T09:57:08.760718Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:57:08.937894Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:57:10.335386Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:57:11.220096Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:57:29.623265Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-27T09:58:28.609126Z  INFO herdr::server::headless: client detached client_id=4
+2026-09-27T09:58:28.612644Z  INFO herdr::server::headless: client disconnected client_id=4
+2026-09-27T10:01:18.182152Z  INFO herdr::server::headless: server shutdown initiated
+2026-09-27T10:01:18.236565Z  INFO herdr::server::headless: completing server shutdown
+2026-09-27T10:01:18.236924Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T10:01:18.236936Z  INFO herdr::server::headless: headless server exiting
+2026-09-27T10:01:18.237717Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 1, signal: None }"
+2026-09-27T10:01:18.261880Z  INFO herdr::pane: pane session terminated pane=5 pid=2217 signal=Hangup
+2026-09-27T10:01:18.262735Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=6 status="ExitStatus { code: 1, signal: None }"
+2026-09-27T10:01:18.287149Z  INFO herdr::pane: pane session terminated pane=6 pid=7367 signal=Hangup
+2026-09-27T10:01:18.288024Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-09-27T10:01:18.312471Z  INFO herdr::pane: pane session terminated pane=3 pid=2216 signal=Hangup
+2026-09-27T10:01:18.317120Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=7 status="ExitStatus { code: 1, signal: None }"
+2026-09-27T10:01:18.874491Z  INFO herdr::pane: pane session terminated pane=7 pid=7630 signal=Terminate
+2026-09-27T10:01:18.876402Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-09-27T10:01:19.219372Z  INFO herdr::pane: pane session terminated pane=4 pid=2318 signal=Terminate
+2026-09-27T10:01:19.221166Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=8 status="ExitStatus { code: 1, signal: None }"
+2026-09-27T10:01:19.240902Z  INFO herdr::pane: pane session terminated pane=8 pid=15106 signal=Hangup
+2026-09-27T10:01:19.242124Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=2214
+2026-09-27T10:03:29.325482Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=2560 target=8192
+2026-09-27T10:03:29.326789Z  INFO herdr::api::server: api server listening path=/Users/sinhlhvn/.config/herdr/herdr.sock
+2026-09-27T10:03:29.330373Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-09-27T10:03:29.335197Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=1483
+2026-09-27T10:03:29.336875Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-09-27T10:03:29.339909Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=1484
+2026-09-27T10:03:29.340668Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-09-27T10:03:29.342618Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=1486
+2026-09-27T10:03:29.343378Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-09-27T10:03:29.345183Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=1489
+2026-09-27T10:03:29.345810Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=3
+2026-09-27T10:03:29.345839Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-09-27T10:03:29.376527Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-09-27T10:03:29.379756Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/Users/sinhlhvn
+2026-09-27T10:03:29.380149Z  INFO herdr::server::headless: client protocol socket listening path=/Users/sinhlhvn/.config/herdr/herdr-client.sock
+2026-09-27T10:03:29.380169Z  INFO herdr::server::headless: herdr server started api_socket=/Users/sinhlhvn/.config/herdr/herdr.sock client_socket=/Users/sinhlhvn/.config/herdr/herdr-client.sock
+2026-09-27T10:03:29.380895Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=1482
+2026-09-27T10:03:29.436626Z  INFO herdr::server::headless: client connected client_id=2 cols=140 rows=40 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-09-27T10:03:29.455233Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=39 cols=106 scrollback_limit_bytes=10000000
+2026-09-27T10:03:29.457509Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=1622
+2026-09-27T10:03:29.457673Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=39 cols=105 scrollback_limit_bytes=10000000
+2026-09-27T10:03:29.459611Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=1623
+2026-09-27T10:03:29.608398Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.1"
+2026-09-27T10:03:29.846870Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T10:03:29.846901Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T10:03:30.009869Z  INFO herdr::pane: agent changed pane=2 previous_agent=None agent=Some(Claude) process=claude pgid=Some(1694)
+2026-09-27T10:03:30.011086Z  INFO herdr::pane: agent changed pane=5 previous_agent=None agent=Some(Claude) process=claude pgid=Some(1693)
+2026-09-27T10:03:30.068592Z  INFO herdr::update: auto-update check: v0.9.1 available through Homebrew, waiting for explicit install
+2026-09-27T10:03:34.462989Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T10:17:26.095795Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:17:26.096902Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:17:26.120960Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:17:26.121202Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:17:28.214343Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:17:28.214594Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:17:28.239938Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:17:28.240194Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:17:29.055400Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:17:29.055655Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:17:29.081553Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:17:29.081793Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:17:31.497663Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:17:31.497948Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:17:31.522469Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:17:31.522718Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:25:59.437149Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-09-27T10:29:22.147203Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T10:29:22.147408Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-27T10:29:27.150695Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T10:29:45.110364Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T10:29:53.083081Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T10:33:29.718956Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T10:33:29.719181Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T10:41:40.615526Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T10:41:40.615596Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T10:41:40.863338Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-27T10:41:40.863453Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-27T10:41:45.866714Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T10:43:29.930253Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-27T10:43:29.930442Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-27T10:43:34.933682Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-27T10:59:44.020120Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T10:59:44.551036Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:59:44.551080Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T10:59:44.551504Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:59:44.552033Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T10:59:46.192464Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T11:09:09.644753Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T11:09:09.644922Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T11:39:09.198192Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T11:39:09.198367Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T12:09:09.307893Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T12:09:09.308040Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T12:36:59.486554Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T12:37:01.919555Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T12:40:00.835888Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T12:40:03.218358Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T12:42:57.599903Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T12:42:59.941132Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T13:27:01.480087Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T13:27:01.480237Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T14:01:41.244452Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T14:01:43.625657Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T14:04:10.563323Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T14:04:11.215991Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T14:05:57.489745Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T14:05:58.101733Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-27T17:01:30.575484Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-27T17:01:30.575604Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-27T23:13:02.363893Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T23:13:02.363890Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-27T23:13:02.364143Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-27T23:13:02.364259Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-28T02:10:57.822463Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-28T02:10:57.960703Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-28T02:17:16.544157Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T02:17:16.544307Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T02:47:39.237526Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T02:47:39.237675Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T03:18:11.952505Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T03:18:11.952636Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T03:53:30.171622Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T03:53:30.171759Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T04:23:30.362238Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T04:23:30.362391Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T04:42:42.429790Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-28T04:42:42.429849Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-28T04:42:46.154824Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-28T04:42:46.154923Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w16" tab_id="w16:t1"
+2026-09-28T04:42:46.886305Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-28T04:42:46.886456Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-28T04:42:51.890056Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T04:54:52.998591Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T04:54:52.998770Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T07:12:38.412568Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T07:12:38.412660Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T07:42:38.394634Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T07:42:38.394818Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T08:02:41.603566Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T08:02:41.841058Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T08:24:09.178820Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T08:24:09.178954Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T08:54:16.022362Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-28T08:54:21.026822Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T08:54:43.198890Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-28T08:54:48.203113Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T09:00:12.589685Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-28T09:00:17.592211Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T09:02:12.028394Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-28T09:02:17.032368Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T09:02:52.264151Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T09:02:52.264302Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T09:04:54.171524Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-28T09:04:59.175105Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T09:34:15.217511Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=44 cell_width_px=0 cell_height_px=0
+2026-09-28T09:34:15.232535Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-28T09:34:15.232897Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-28T09:34:16.546830Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-28T09:34:16.547072Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-28T09:34:16.564175Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-28T09:35:24.877459Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T09:35:24.877606Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T09:37:28.272597Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-28T09:37:33.276293Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T09:41:04.852713Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-28T09:41:06.107870Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T09:41:09.856611Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T09:41:21.621013Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=44 cell_width_px=0 cell_height_px=0
+2026-09-28T09:41:21.651833Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-28T09:41:21.652126Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-28T09:41:22.831983Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-28T09:41:22.832224Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-28T09:41:22.869644Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-28T10:08:03.365419Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T10:08:03.365521Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T10:55:33.147380Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-28T10:55:33.147532Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-28T10:55:33.147692Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-28T10:55:33.147824Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-28T13:43:31.250339Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T13:43:31.250440Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T14:19:36.111556Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-28T14:25:42.595930Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-28T14:25:44.996014Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-28T14:51:03.332905Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T14:51:03.332956Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T15:14:00.214315Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-28T15:14:00.398954Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-28T15:21:03.231077Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T15:21:03.231212Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T17:21:44.058119Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=7 rows=44 cols=142 scrollback_limit_bytes=10000000
+2026-09-28T17:21:44.061323Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=7 pid=21904
+2026-09-28T17:21:44.061449Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t3"
+2026-09-28T17:21:44.061469Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t3"
+2026-09-28T17:21:49.067226Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=3
+2026-09-28T17:22:07.875256Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T17:22:12.419271Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T17:22:13.479365Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T17:22:13.905019Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T17:22:31.218936Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T17:29:34.194773Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T17:29:34.194863Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T17:59:34.209030Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T17:59:34.209205Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T18:29:34.216446Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T18:29:34.216519Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T18:50:56.818922Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=8 rows=44 cols=142 scrollback_limit_bytes=10000000
+2026-09-28T18:50:56.827077Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=8 pid=23180
+2026-09-28T18:50:56.827720Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w17" pane_id=8
+2026-09-28T18:50:56.827741Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-09-28T18:50:56.827769Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w17" tab_id="w17:t1"
+2026-09-28T18:50:56.827784Z  INFO herdr::logging: workspace renamed event="workspace.rename" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-09-28T18:51:01.832826Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-28T18:52:54.753791Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-28T18:59:34.212966Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T18:59:34.213006Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T19:29:34.172426Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T19:29:34.172587Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T19:59:34.228737Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T19:59:34.228867Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T20:29:35.828560Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T20:29:35.828704Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T20:59:34.231653Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-28T20:59:34.232572Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-28T22:58:24.350888Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-28T22:58:24.350981Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-28T22:58:24.351183Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-28T22:58:24.351305Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-29T02:45:43.066863Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T02:45:43.067004Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T04:19:44.044836Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-29T04:19:44.145100Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-29T04:48:58.768489Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T04:48:58.769167Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T05:56:07.558428Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-29T05:56:09.752066Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-29T06:20:20.677211Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T06:20:20.677367Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T06:27:33.324844Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-29T06:27:33.325064Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t3"
+2026-09-29T06:27:38.329508Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:30:08.893300Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=7 status="ExitStatus { code: 1, signal: None }"
+2026-09-29T06:30:08.912250Z  INFO herdr::pane: pane session terminated pane=7 pid=21904 signal=Hangup
+2026-09-29T06:30:08.912971Z  WARN herdr::app::actions: PaneDied for unknown pane pane=7
+2026-09-29T06:30:12.851038Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T06:30:17.853583Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:31:20.323806Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T06:31:22.633852Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T06:31:27.637505Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:31:33.082636Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T06:31:38.086316Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:31:46.919988Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T06:31:51.923809Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:31:57.503233Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T06:32:02.506681Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:32:03.897090Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=9 rows=48 cols=190 scrollback_limit_bytes=10000000
+2026-09-29T06:32:03.903814Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=9 pid=26999
+2026-09-29T06:32:03.904110Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t4"
+2026-09-29T06:32:03.904154Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t4"
+2026-09-29T06:32:07.475684Z  INFO herdr::pane: agent changed pane=9 previous_agent=None agent=Some(Claude) process=claude pgid=Some(27038)
+2026-09-29T06:32:13.190016Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:32:15.474604Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T06:32:19.258295Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t4"
+2026-09-29T06:32:24.260030Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:32:45.131099Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T06:32:50.135296Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:33:40.773694Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t4"
+2026-09-29T06:33:42.925712Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-09-29T06:33:42.925745Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w17" tab_id="w17:t1"
+2026-09-29T06:33:47.928795Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:34:15.932011Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-29T06:34:15.932149Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t4"
+2026-09-29T06:34:18.660703Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T06:34:21.168951Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T06:34:26.171652Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T06:50:17.708136Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T06:50:17.708305Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T06:59:51.117478Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T06:59:56.121579Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T07:00:27.025622Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-09-29T07:00:27.025712Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w17" tab_id="w17:t1"
+2026-09-29T07:00:32.029954Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T07:00:53.847674Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-29T07:00:53.847783Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-29T07:00:56.201136Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-29T07:00:56.201177Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w16" tab_id="w16:t1"
+2026-09-29T07:00:56.621850Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-29T07:00:56.621936Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T07:01:01.625476Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T07:01:19.581114Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T07:01:24.585032Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T07:01:28.428585Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T07:01:33.432498Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T07:01:41.853057Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-29T07:01:41.853314Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-29T07:01:41.928426Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=48 cell_width_px=0 cell_height_px=0
+2026-09-29T07:07:43.867683Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-29T07:07:43.867943Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-29T07:07:43.938868Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-29T07:07:46.282490Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T07:07:51.285584Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T07:08:00.345083Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-29T07:08:15.693262Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-29T07:09:20.427117Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-29T07:09:20.502095Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-29T07:20:17.402526Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T07:20:17.402679Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T07:50:18.470925Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T07:50:18.471138Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T08:20:17.885990Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T08:20:17.886053Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T08:36:45.720626Z  INFO herdr::server::headless: client resize client_id=2 cols=140 rows=40 cell_width_px=0 cell_height_px=0
+2026-09-29T08:50:17.451895Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T08:50:17.452054Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T09:07:29.820994Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-29T09:07:29.927326Z  INFO herdr::server::headless: client resize client_id=2 cols=140 rows=40 cell_width_px=0 cell_height_px=0
+2026-09-29T09:07:31.889671Z  INFO herdr::server::headless: client resize client_id=2 cols=140 rows=40 cell_width_px=0 cell_height_px=0
+2026-09-29T09:12:35.843017Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-29T09:12:35.843184Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T09:12:36.272733Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-29T09:12:40.846037Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T09:12:48.686060Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T09:12:53.689240Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T09:13:26.770805Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-09-29T09:15:46.308803Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T09:15:51.309859Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T09:16:05.986059Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-29T09:16:23.238641Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T09:16:26.363464Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T09:16:31.367519Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T09:26:19.496660Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T09:26:24.499497Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T09:26:46.588028Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T09:26:51.591603Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T09:26:56.622898Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T09:27:01.625613Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T09:30:12.490993Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=49 cell_width_px=0 cell_height_px=0
+2026-09-29T09:30:16.014451Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-29T09:30:16.120896Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-29T09:32:26.424766Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-29T09:32:26.424926Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-29T09:32:27.146926Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-09-29T09:32:27.147004Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w17" tab_id="w17:t1"
+2026-09-29T09:32:32.150064Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=4
+2026-09-29T09:32:36.965271Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=10 rows=44 cols=190 scrollback_limit_bytes=10000000
+2026-09-29T09:32:36.972262Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=10 pid=34673
+2026-09-29T09:32:36.972747Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w18" pane_id=10
+2026-09-29T09:32:36.972762Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w18"
+2026-09-29T09:32:36.972788Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w18" tab_id="w18:t1"
+2026-09-29T09:32:36.972798Z  INFO herdr::logging: workspace renamed event="workspace.rename" subsystem="workspace" outcome="ok" workspace_id="w18"
+2026-09-29T09:32:41.977112Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-29T09:32:42.049371Z  INFO herdr::pane: agent changed pane=10 previous_agent=None agent=Some(Claude) process=claude pgid=Some(34717)
+2026-09-29T09:32:48.017442Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-29T09:36:33.423627Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T09:36:33.423731Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T10:06:33.170257Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T10:06:33.170401Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T10:27:37.498311Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-29T10:27:37.498426Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T10:27:39.354347Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T10:27:44.358451Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-29T10:27:57.920556Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T10:28:05.668301Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-29T10:36:34.442112Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T10:36:34.442281Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T10:43:20.126759Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T10:43:25.130700Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-29T10:43:47.086459Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-29T10:44:22.153903Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-29T10:52:51.054558Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-29T10:52:54.230107Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T10:52:59.234068Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-29T10:53:57.278388Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-29T10:53:57.278416Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-29T10:53:57.278704Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-29T10:53:57.278897Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-29T11:29:33.822997Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T11:29:33.823127Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T12:52:18.778783Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T12:52:18.778948Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T13:22:19.377070Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T13:22:19.378209Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T13:48:54.638154Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-29T13:48:59.643572Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-29T13:52:18.790272Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T13:52:18.790341Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T14:22:19.303772Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T14:22:19.303904Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-29T14:41:02.704859Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-29T14:41:11.405671Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-29T14:52:19.316581Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-29T14:52:19.317097Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T00:19:37.348058Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-30T00:19:37.348065Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-30T00:19:37.348332Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-30T00:19:37.348471Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-30T01:53:00.390199Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t4"
+2026-09-30T01:53:05.394722Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-30T01:55:59.908568Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-30T01:59:09.857381Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T01:59:10.922953Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-30T01:59:15.927831Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-30T01:59:40.557199Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-30T01:59:46.179509Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-30T02:11:00.915561Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T02:11:00.915846Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T02:31:58.831631Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T02:32:06.572612Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-30T02:32:20.798970Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-30T02:32:25.802326Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-30T02:32:27.610745Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-30T02:34:10.900038Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-09-30T02:34:10.900140Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w17" tab_id="w17:t1"
+2026-09-30T02:34:14.218697Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-30T02:34:14.218848Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w16" tab_id="w16:t1"
+2026-09-30T02:34:15.051426Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-09-30T02:34:15.051549Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w17" tab_id="w17:t1"
+2026-09-30T02:34:16.159651Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-30T02:34:16.159952Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w16" tab_id="w16:t1"
+2026-09-30T02:34:17.225585Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-09-30T02:34:17.225733Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-09-30T02:34:17.735387Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-30T02:34:17.735494Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-30T02:34:20.668671Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T02:34:25.672811Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-30T02:35:11.264257Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-30T02:35:16.269005Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-30T02:35:28.883502Z  INFO herdr::app::actions: copied selection to clipboard
+2026-09-30T02:35:30.958621Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T02:35:35.962509Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-30T02:36:28.087528Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-30T02:36:33.091409Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=5
+2026-09-30T02:36:54.029088Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=11 rows=44 cols=142 scrollback_limit_bytes=10000000
+2026-09-30T02:36:54.038254Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=11 pid=42530
+2026-09-30T02:36:54.039053Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w19" pane_id=11
+2026-09-30T02:36:54.039086Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w19"
+2026-09-30T02:36:54.039153Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t1"
+2026-09-30T02:36:54.039182Z  INFO herdr::logging: workspace renamed event="workspace.rename" subsystem="workspace" outcome="ok" workspace_id="w19"
+2026-09-30T02:36:59.044744Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T02:37:21.418368Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-09-30T02:37:25.448302Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=12 rows=44 cols=142 scrollback_limit_bytes=10000000
+2026-09-30T02:37:25.452182Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=12 pid=42706
+2026-09-30T02:37:25.452318Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t2"
+2026-09-30T02:37:25.452350Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t2"
+2026-09-30T02:37:28.519234Z  INFO herdr::pane: agent changed pane=12 previous_agent=None agent=Some(Claude) process=claude pgid=Some(42746)
+2026-09-30T02:37:30.456573Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T02:37:36.161262Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T02:38:15.133094Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-30T02:38:15.133151Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-30T02:38:16.873812Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T02:38:21.877142Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T02:41:00.899901Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T02:41:00.900023Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T02:48:49.909342Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-30T02:48:54.913002Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T02:49:04.889936Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T02:49:09.440836Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t4"
+2026-09-30T02:49:10.709800Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T02:49:15.711594Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T02:49:30.046521Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w19"
+2026-09-30T02:49:30.046568Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t2"
+2026-09-30T02:49:31.067703Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-09-30T02:49:31.067766Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w17" tab_id="w17:t1"
+2026-09-30T02:49:31.631004Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-30T02:49:31.631119Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w16" tab_id="w16:t1"
+2026-09-30T02:49:32.104865Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-09-30T02:49:32.104955Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T02:49:37.108865Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T02:56:01.480024Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-09-30T02:56:06.483637Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T02:56:24.256087Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-09-30T02:56:29.260315Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T03:30:34.029127Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T03:30:34.029251Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T04:05:40.774089Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T04:05:40.774278Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T04:36:06.242847Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T04:36:06.242990Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T06:36:02.789670Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T06:36:02.789849Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T06:47:53.787139Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w16"
+2026-09-30T06:47:53.787235Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w16" tab_id="w16:t1"
+2026-09-30T06:47:58.789940Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-09-30T07:20:18.237010Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T07:20:18.237129Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T08:07:55.275306Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T08:07:55.275453Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T08:46:24.881652Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T08:46:24.881815Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T09:01:21.264005Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-30T09:01:21.264335Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-30T09:01:21.349350Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=44 cell_width_px=0 cell_height_px=0
+2026-09-30T09:16:24.970995Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T09:16:24.971115Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T09:44:53.505340Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-30T09:44:53.572813Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-30T09:44:53.573109Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-30T09:46:24.944562Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T09:46:24.944724Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T10:16:24.874360Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T10:16:24.874504Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T10:52:37.648091Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-30T10:52:37.648114Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-30T10:52:37.648400Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-30T10:52:37.648528Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-30T13:28:12.435918Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-09-30T13:38:24.538423Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T13:38:24.538587Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T14:08:23.770763Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T14:08:23.770938Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T14:38:27.460399Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T14:38:27.460561Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T15:08:24.975636Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T15:08:24.976058Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T15:14:32.903922Z  INFO herdr::server::headless: client resize client_id=2 cols=140 rows=40 cell_width_px=0 cell_height_px=0
+2026-09-30T15:14:32.991456Z  INFO herdr::server::headless: client resize client_id=2 cols=140 rows=40 cell_width_px=0 cell_height_px=0
+2026-09-30T15:14:35.393278Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-09-30T15:14:35.557619Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-09-30T15:14:51.664378Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-09-30T16:59:54.754327Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T16:59:54.754487Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T17:29:54.708608Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T17:29:54.708723Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T17:59:54.778611Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T17:59:54.778768Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T22:26:46.971917Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-09-30T22:26:46.972142Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-09-30T22:42:25.894981Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-30T22:42:25.894980Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-09-30T22:42:25.895320Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-09-30T22:42:25.895438Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-01T02:33:03.502065Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T02:33:16.384868Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T02:33:16.999384Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T02:34:04.374045Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T02:34:04.374122Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T03:04:04.624943Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T03:04:04.625057Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T03:34:04.368006Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T03:34:04.368115Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T04:04:04.502960Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T04:04:04.503022Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T04:07:07.949572Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T04:34:04.599402Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T04:34:04.599479Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T05:04:04.382424Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T05:04:04.382575Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T05:34:04.568860Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T05:34:04.568973Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T06:04:04.392660Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T06:04:04.392794Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T06:34:04.457042Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T06:34:04.457195Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T07:04:04.551116Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T07:04:04.551301Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T07:34:04.514596Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T07:34:04.514728Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T08:04:05.473190Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T08:04:05.473300Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T08:17:10.758832Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-10-01T08:17:10.758959Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:17:15.764190Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:17:17.063035Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:17:22.068489Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:19:24.107684Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T08:19:36.907790Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:19:41.911872Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:20:35.068451Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:20:40.072186Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:21:26.251458Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:21:31.256296Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:22:20.489316Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:22:25.493555Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:22:36.502554Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:22:38.820253Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:22:42.657226Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T08:22:43.824265Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:22:56.099611Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T08:23:00.725739Z  INFO herdr::app::actions: copied selection to clipboard
+2026-10-01T08:23:23.698232Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w19"
+2026-10-01T08:23:23.698310Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t2"
+2026-10-01T08:23:27.788965Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t1"
+2026-10-01T08:23:29.071711Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t2"
+2026-10-01T08:23:30.528757Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t1"
+2026-10-01T08:23:35.533055Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:34:04.467826Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T08:34:04.467987Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T08:45:43.142135Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t2"
+2026-10-01T08:45:45.559801Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w19" tab_id="w19:t1"
+2026-10-01T08:45:50.565602Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:47:54.362082Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w15"
+2026-10-01T08:47:54.362161Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:47:59.363426Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:49:34.882323Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T08:49:42.391255Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T08:49:46.870661Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T08:49:52.917934Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-01T08:50:28.970643Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:50:33.974180Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:51:32.281054Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-10-01T08:51:32.281353Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-01T08:51:32.364205Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=44 cell_width_px=0 cell_height_px=0
+2026-10-01T08:53:10.998782Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-10-01T08:53:11.054501Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-10-01T08:53:11.054818Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-01T08:53:26.214106Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:53:31.216921Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:53:46.297333Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:53:51.301974Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:53:54.402197Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:53:59.407093Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:54:28.102040Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:54:30.071714Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:54:35.076756Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:55:29.826682Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:55:34.830764Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:55:37.239384Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T08:55:42.242117Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T08:56:35.196885Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T08:56:40.200778Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T09:04:04.396978Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T09:04:04.397061Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T09:04:08.765056Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T09:04:13.767826Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T09:05:41.056752Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T09:05:46.061989Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T09:16:13.322562Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t1"
+2026-10-01T09:16:18.327226Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T09:20:59.123778Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w15" tab_id="w15:t2"
+2026-10-01T09:21:04.127274Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-01T09:36:22.756595Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T09:36:22.756694Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T10:06:22.788244Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T10:06:22.789579Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T10:36:22.812479Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T10:36:22.812943Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T12:21:21.840011Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-10-01T12:21:21.840019Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-10-01T12:21:21.840281Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-01T12:21:21.840413Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-01T12:51:01.375169Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T12:51:01.376370Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T13:21:01.302570Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-01T13:21:01.302725Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-01T22:48:05.599696Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-10-01T22:48:05.599702Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-10-01T22:48:05.599985Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-01T22:48:05.600110Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-02T01:46:43.409405Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-10-02T01:54:15.539586Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T01:54:15.539713Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T02:03:53.420935Z  INFO herdr::server::headless: client resize client_id=2 cols=212 rows=50 cell_width_px=0 cell_height_px=0
+2026-10-02T02:03:53.560744Z  INFO herdr::server::headless: client resize client_id=2 cols=212 rows=50 cell_width_px=0 cell_height_px=0
+2026-10-02T02:03:54.005037Z  INFO herdr::server::headless: client resize client_id=2 cols=212 rows=49 cell_width_px=0 cell_height_px=0
+2026-10-02T02:03:56.148212Z  INFO herdr::server::headless: client resize client_id=2 cols=212 rows=49 cell_width_px=0 cell_height_px=0
+2026-10-02T02:03:56.308902Z  INFO herdr::server::headless: client resize client_id=2 cols=212 rows=49 cell_width_px=0 cell_height_px=0
+2026-10-02T02:24:15.565080Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T02:24:15.565299Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T02:54:15.537959Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T02:54:15.538292Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T03:18:55.546487Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w17"
+2026-10-02T03:18:55.547329Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w17" tab_id="w17:t1"
+2026-10-02T03:19:00.551577Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-02T03:21:35.764899Z  INFO herdr::server::headless: client detached client_id=2
+2026-10-02T03:21:35.768747Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-10-02T03:21:37.560330Z  INFO herdr::server::headless: server shutdown initiated
+2026-10-02T03:21:37.655786Z  INFO herdr::server::headless: completing server shutdown
+2026-10-02T03:21:37.659304Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-02T03:21:37.659372Z  INFO herdr::server::headless: headless server exiting
+2026-10-02T03:21:37.698417Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=10 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.210029Z  INFO herdr::pane: pane session terminated pane=10 pid=34673 signal=Kill
+2026-10-02T03:21:38.210970Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=8 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.235330Z  INFO herdr::pane: pane session terminated pane=8 pid=23180 signal=Hangup
+2026-10-02T03:21:38.269278Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.286926Z  INFO herdr::pane: pane session terminated pane=4 pid=1486 signal=Hangup
+2026-10-02T03:21:38.288650Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.827145Z  INFO herdr::pane: pane session terminated pane=5 pid=1623 signal=Kill
+2026-10-02T03:21:38.829025Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.851633Z  INFO herdr::pane: pane session terminated pane=3 pid=1484 signal=Hangup
+2026-10-02T03:21:38.855182Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.875981Z  INFO herdr::pane: pane session terminated pane=2 pid=1622 signal=Hangup
+2026-10-02T03:21:38.878203Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=6 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.884879Z  INFO herdr::pane: agent changed pane=9 previous_agent=Some(Claude) agent=None pgid=Some(26999)
+2026-10-02T03:21:38.885298Z  INFO herdr::pane: agent changed pane=12 previous_agent=Some(Claude) agent=None pgid=Some(42706)
+2026-10-02T03:21:38.899640Z  INFO herdr::pane: pane session terminated pane=6 pid=1489 signal=Hangup
+2026-10-02T03:21:38.901474Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.921382Z  INFO herdr::pane: pane session terminated pane=1 pid=1483 signal=Hangup
+2026-10-02T03:21:38.932455Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=9 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.945304Z  INFO herdr::pane: pane session terminated pane=9 pid=26999 signal=Hangup
+2026-10-02T03:21:38.949903Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=11 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.972203Z  INFO herdr::pane: pane session terminated pane=11 pid=42530 signal=Hangup
+2026-10-02T03:21:38.974032Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=12 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T03:21:38.996338Z  INFO herdr::pane: pane session terminated pane=12 pid=42706 signal=Hangup
+2026-10-02T03:21:38.997703Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=1482
+2026-10-02T06:19:59.211667Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=2048 target=8192
+2026-10-02T06:19:59.213104Z  INFO herdr::api::server: api server listening path=/Users/sinhlhvn/.config/herdr/herdr.sock
+2026-10-02T06:19:59.216812Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.223460Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=3114
+2026-10-02T06:19:59.225134Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.228141Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=3115
+2026-10-02T06:19:59.228751Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.231034Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=3116
+2026-10-02T06:19:59.231647Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=7 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.234184Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=7 pid=3120
+2026-10-02T06:19:59.234804Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=8 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.237398Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=8 pid=3124
+2026-10-02T06:19:59.238322Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=10 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.241343Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=10 pid=3130
+2026-10-02T06:19:59.241962Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=6
+2026-10-02T06:19:59.241998Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.272840Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-02T06:19:59.276536Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/Users/sinhlhvn
+2026-10-02T06:19:59.276844Z  INFO herdr::server::headless: client protocol socket listening path=/Users/sinhlhvn/.config/herdr/herdr-client.sock
+2026-10-02T06:19:59.276875Z  INFO herdr::server::headless: herdr server started api_socket=/Users/sinhlhvn/.config/herdr/herdr.sock client_socket=/Users/sinhlhvn/.config/herdr/herdr-client.sock
+2026-10-02T06:19:59.277635Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=3113
+2026-10-02T06:19:59.315229Z  INFO herdr::server::headless: client connected client_id=2 cols=140 rows=40 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-10-02T06:19:59.335665Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=39 cols=105 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.338467Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=3306
+2026-10-02T06:19:59.338645Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=39 cols=105 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.340845Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=3308
+2026-10-02T06:19:59.341037Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=39 cols=105 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.343607Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=3309
+2026-10-02T06:19:59.343794Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=9 rows=39 cols=105 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.346623Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=9 pid=3311
+2026-10-02T06:19:59.346893Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=11 rows=39 cols=105 scrollback_limit_bytes=10000000
+2026-10-02T06:19:59.349186Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=11 pid=3316
+2026-10-02T06:19:59.789132Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.3"
+2026-10-02T06:19:59.893283Z  INFO herdr::pane: agent changed pane=5 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3487)
+2026-10-02T06:19:59.893283Z  INFO herdr::pane: agent changed pane=2 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3485)
+2026-10-02T06:19:59.896662Z  INFO herdr::pane: agent changed pane=6 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3486)
+2026-10-02T06:19:59.898960Z  INFO herdr::pane: agent changed pane=9 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3484)
+2026-10-02T06:19:59.902422Z  INFO herdr::pane: agent changed pane=11 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3488)
+2026-10-02T06:20:00.391095Z  INFO herdr::update: auto-update check: v0.9.3 available through Homebrew, waiting for explicit install
+2026-10-02T06:20:02.057383Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T06:20:02.057407Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T06:20:04.353071Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=6
+2026-10-02T06:20:05.529076Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=12 rows=39 cols=106 scrollback_limit_bytes=10000000
+2026-10-02T06:20:05.534517Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=12 pid=3757
+2026-10-02T06:20:05.535001Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1A" pane_id=12
+2026-10-02T06:20:05.535016Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1A"
+2026-10-02T06:20:05.535049Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1A" tab_id="w1A:t1"
+2026-10-02T06:20:05.535084Z  INFO herdr::logging: workspace renamed event="workspace.rename" subsystem="workspace" outcome="ok" workspace_id="w1A"
+2026-10-02T06:20:10.538589Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=7
+2026-10-02T06:20:16.102700Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-10-02T06:21:20.731105Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-02T06:22:23.695253Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-02T06:24:03.419163Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-02T06:49:59.576081Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T06:49:59.576139Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T06:58:17.739733Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-02T07:19:59.985868Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T07:19:59.985973Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T07:49:59.608534Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T07:49:59.608663Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T08:03:47.048398Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-10-02T08:03:47.186252Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-10-02T08:06:19.062714Z  INFO herdr::server::headless: client resize client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0
+2026-10-02T08:15:38.119612Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-10-02T08:15:38.246648Z  INFO herdr::server::headless: client resize client_id=2 cols=176 rows=45 cell_width_px=0 cell_height_px=0
+2026-10-02T08:20:00.389400Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T08:20:00.389509Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T08:50:00.305750Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T08:50:00.305868Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T09:12:00.485901Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-02T09:12:07.547044Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=13 rows=44 cols=142 scrollback_limit_bytes=10000000
+2026-10-02T09:12:07.554350Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=13 pid=9587
+2026-10-02T09:12:07.554624Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w1A" tab_id="w1A:t2"
+2026-10-02T09:12:07.554687Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1A" tab_id="w1A:t2"
+2026-10-02T09:12:12.559406Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=7
+2026-10-02T09:19:39.389025Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-02T09:19:59.604797Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T09:19:59.604919Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T09:49:59.601226Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T09:49:59.601394Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T11:19:34.120231Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-10-02T11:19:34.122335Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-02T11:19:34.223584Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-10-02T11:19:34.223875Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-10-02T14:48:28.916724Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-02T14:48:28.916892Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-02T15:07:15.124710Z  INFO herdr::server::headless: client resize client_id=2 cols=80 rows=24 cell_width_px=0 cell_height_px=0
+2026-10-02T15:07:15.128299Z  INFO herdr::server::headless: client detached client_id=2
+2026-10-02T15:07:15.128377Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-10-02T15:07:16.984063Z  INFO herdr::server::headless: server shutdown initiated
+2026-10-02T15:07:17.036229Z  INFO herdr::server::headless: completing server shutdown
+2026-10-02T15:07:17.036855Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=7
+2026-10-02T15:07:17.036870Z  INFO herdr::server::headless: headless server exiting
+2026-10-02T15:07:17.038239Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:17.062047Z  INFO herdr::pane: pane session terminated pane=1 pid=3114 signal=Hangup
+2026-10-02T15:07:17.062794Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=12 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:17.084869Z  INFO herdr::pane: pane session terminated pane=12 pid=3757 signal=Hangup
+2026-10-02T15:07:17.085757Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=13 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:17.110096Z  INFO herdr::pane: pane session terminated pane=13 pid=9587 signal=Hangup
+2026-10-02T15:07:17.111227Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:17.690986Z  INFO herdr::pane: pane session terminated pane=5 pid=3308 signal=Terminate
+2026-10-02T15:07:17.691809Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=9 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.240171Z  INFO herdr::pane: pane session terminated pane=9 pid=3311 signal=Kill
+2026-10-02T15:07:18.242452Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=7 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.262082Z  INFO herdr::pane: pane session terminated pane=7 pid=3120 signal=Hangup
+2026-10-02T15:07:18.264403Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=10 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.274221Z  INFO herdr::pane: agent changed pane=2 previous_agent=Some(Claude) agent=None pgid=Some(3306)
+2026-10-02T15:07:18.274227Z  INFO herdr::pane: agent changed pane=6 previous_agent=Some(Claude) agent=None pgid=Some(3309)
+2026-10-02T15:07:18.287315Z  INFO herdr::pane: pane session terminated pane=10 pid=3130 signal=Hangup
+2026-10-02T15:07:18.289702Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.312509Z  INFO herdr::pane: pane session terminated pane=2 pid=3306 signal=Hangup
+2026-10-02T15:07:18.314965Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.337796Z  INFO herdr::pane: pane session terminated pane=4 pid=3116 signal=Hangup
+2026-10-02T15:07:18.339952Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.362978Z  INFO herdr::pane: pane session terminated pane=3 pid=3115 signal=Hangup
+2026-10-02T15:07:18.365150Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=8 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.388192Z  INFO herdr::pane: pane session terminated pane=8 pid=3124 signal=Hangup
+2026-10-02T15:07:18.390751Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=6 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.410452Z  INFO herdr::pane: pane session terminated pane=6 pid=3309 signal=Hangup
+2026-10-02T15:07:18.412549Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=11 status="ExitStatus { code: 1, signal: None }"
+2026-10-02T15:07:18.435832Z  INFO herdr::pane: pane session terminated pane=11 pid=3316 signal=Hangup
+2026-10-02T15:07:18.436940Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=3113
+2026-10-03T05:34:26.069051Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=2048 target=8192
+2026-10-03T05:34:26.070542Z  INFO herdr::api::server: api server listening path=/Users/sinhlhvn/.config/herdr/herdr.sock
+2026-10-03T05:34:26.074773Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.078736Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=3241
+2026-10-03T05:34:26.079887Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.082245Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=3242
+2026-10-03T05:34:26.082580Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.084703Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=3243
+2026-10-03T05:34:26.085411Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=7 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.088304Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=7 pid=3247
+2026-10-03T05:34:26.089051Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=8 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.091299Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=8 pid=3252
+2026-10-03T05:34:26.092143Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=10 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.094504Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=10 pid=3257
+2026-10-03T05:34:26.095107Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=12 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.097012Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=12 pid=3263
+2026-10-03T05:34:26.097170Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=13 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.099172Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=13 pid=3267
+2026-10-03T05:34:26.099772Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=7
+2026-10-03T05:34:26.099806Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.130294Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-03T05:34:26.134672Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/Users/sinhlhvn/.config
+2026-10-03T05:34:26.135218Z  INFO herdr::server::headless: client protocol socket listening path=/Users/sinhlhvn/.config/herdr/herdr-client.sock
+2026-10-03T05:34:26.135275Z  INFO herdr::server::headless: herdr server started api_socket=/Users/sinhlhvn/.config/herdr/herdr.sock client_socket=/Users/sinhlhvn/.config/herdr/herdr-client.sock
+2026-10-03T05:34:26.136235Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=3240
+2026-10-03T05:34:26.170662Z  INFO herdr::server::headless: client connected client_id=2 cols=224 rows=50 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-10-03T05:34:26.191035Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=49 cols=189 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.195005Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=3490
+2026-10-03T05:34:26.195437Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=49 cols=189 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.198206Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=3494
+2026-10-03T05:34:26.198412Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=49 cols=189 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.203016Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=3498
+2026-10-03T05:34:26.203261Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=9 rows=49 cols=189 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.209212Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=9 pid=3507
+2026-10-03T05:34:26.209394Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=11 rows=49 cols=189 scrollback_limit_bytes=10000000
+2026-10-03T05:34:26.214152Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=11 pid=3511
+2026-10-03T05:34:26.436721Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-10-03T05:34:26.436750Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-10-03T05:34:26.525648Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.9.3"
+2026-10-03T05:34:26.749887Z  INFO herdr::pane: agent changed pane=2 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3672)
+2026-10-03T05:34:26.752216Z  INFO herdr::pane: agent changed pane=5 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3689)
+2026-10-03T05:34:26.755651Z  INFO herdr::pane: agent changed pane=6 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3673)
+2026-10-03T05:34:26.762229Z  INFO herdr::pane: agent changed pane=9 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3671)
+2026-10-03T05:34:26.766823Z  INFO herdr::pane: agent changed pane=11 previous_agent=None agent=Some(Claude) process=claude pgid=Some(3675)
+2026-10-03T05:34:26.944352Z  INFO herdr::update: auto-update check: v0.9.3 available through Homebrew, waiting for explicit install
+2026-10-03T05:34:29.775264Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w14"
+2026-10-03T05:34:29.775303Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t2"
+2026-10-03T05:34:34.503407Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w14" tab_id="w14:t1"
+2026-10-03T05:34:38.690774Z  INFO herdr::pane: agent changed pane=1 previous_agent=None agent=Some(Claude) process=claude pgid=Some(4047)
+2026-10-03T05:34:44.282923Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/sinhlhvn/.config/herdr/session.json workspaces=7
+2026-10-03T05:34:47.449454Z  INFO herdr::pane: agent changed pane=1 previous_agent=Some(Claude) agent=None pgid=Some(3241)

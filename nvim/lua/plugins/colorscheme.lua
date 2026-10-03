@@ -23,6 +23,32 @@ end
 --   text     #2e3145  11.31:1 on base, against Latte's own 7.06:1
 --   subtext0 #494c66   7.40:1, up from 4.37:1 — stock Latte missed AA here
 --   accent   #c2410c   4.58:1; Latte's peach (#fe640b) is 2.64:1 and fails 3:1
+-- Latte's syntax palette, darkened to clear 4.5:1 on `base`.
+--
+-- Stock Latte tunes its accent hues for a *light-grey* UI, not for 10pt code on
+-- it: `peach` lands at 2.64:1, `yellow` at 2.31:1, `pink` at 2.34:1. That is the
+-- same failure already called out for `accent` above, just spread across the
+-- roles that cover most of a source file. Each value below keeps catppuccin's
+-- hue and saturation and only drops lightness until it reaches 4.5:1, so the
+-- theme still reads as Latte.
+--
+-- `mauve` (4.79:1) and `red` (4.80:1) already passed and are left alone.
+--
+-- These feed `color_overrides`, so every group catppuccin derives from them
+-- moves too — including the six `RainbowDelimiter*` groups its integration
+-- builds, which were the worst offenders on this side.
+local latte_syntax = {
+  peach = "#be4601", -- 4.57:1, was 2.64 — constants, numbers, builtins
+  yellow = "#996114", -- 4.56:1, was 2.31 — types, constructors
+  green = "#327c21", -- 4.60:1, was 2.96 — strings
+  lavender = "#3d5afc", -- 4.57:1, was 2.81 — properties, struct fields
+  blue = "#1761f5", -- 4.57:1, was 4.34 — functions
+  sky = "#0374a1", -- 4.62:1, was 2.47 — operators
+  maroon = "#d61d2d", -- 4.56:1, was 3.48 — parameters
+  teal = "#13797e", -- 4.57:1, was 3.31 — docstrings
+  pink = "#c71f9a", -- 4.54:1, was 2.34 — string escapes, rainbow step 7
+}
+
 local latte = {
   base = "#eff1f5",
   mantle = "#e6e9ef",
@@ -33,7 +59,7 @@ local latte = {
   subtext0 = "#494c66",
   text = "#2e3145",
   accent = "#c2410c",
-  pink = "#ea76cb",
+  pink = latte_syntax.pink,
 }
 
 return {
@@ -77,6 +103,34 @@ return {
         RainbowDelimiterViolet = { fg = "#bd93f9" },
         RainbowDelimiterPink = { fg = "#ff79c6" },
 
+        -- Syntax roles Dracula leaves collapsed. Every one of these is already
+        -- distinct on the Latte side, so this is the dark theme catching up
+        -- rather than a departure from the pairing.
+
+        -- Punctuation was plain `Normal`, so a comma, a bracket and an
+        -- identifier were the same colour; in a Go or Python file that is most
+        -- of the screen. 5.49:1 on the Dracula background — recessive against
+        -- the 13.36:1 foreground, still far above the 3.03:1 comment colour.
+        ["@punctuation.bracket"] = { fg = "#98a0bd" },
+        ["@punctuation.delimiter"] = { fg = "#98a0bd" },
+
+        -- Field *access* was Dracula's constant purple, which made `cfg.Name`
+        -- read as a number and disagree with the `Name string` that declares it
+        -- (treesitter captures the declaration as `@variable.member`, orange).
+        ["@property"] = { fg = "#ffb86c" },
+        -- A JSON key is a label, not a field access. Cyan keeps it clear of the
+        -- yellow values and the purple numbers, which it shared before.
+        ["@property.json"] = { fg = "#8be9fd" },
+
+        -- Parameters shared orange with fields and module names. Italic is
+        -- Dracula's own published treatment for them, and it picks up Python's
+        -- `self`/`cls` in the signature as a bonus.
+        ["@variable.parameter"] = { fg = "#ffb86c", italic = true },
+        -- `self` in the body was indistinguishable from a literal `3`.
+        ["@variable.builtin"] = { fg = "#bd93f9", italic = true },
+        -- Docstrings were exactly a string. Same hue, italic like a comment.
+        ["@string.documentation"] = { fg = "#f1fa8c", italic = true },
+
         DiagnosticUnderlineError = { undercurl = true, sp = "#ff5555" },
         DiagnosticUnderlineWarn = { undercurl = true, sp = "#f1fa8c" },
         DiagnosticUnderlineInfo = { undercurl = true, sp = "#8be9fd" },
@@ -106,10 +160,10 @@ return {
       -- group that happens to use them: `color_overrides` feeds the whole theme,
       -- so anything deriving from `text` or `subtext0` moves with them.
       color_overrides = {
-        latte = {
+        latte = vim.tbl_extend("error", {
           text = latte.text,
           subtext0 = latte.subtext0,
-        },
+        }, latte_syntax),
       },
       -- Deep-merged into LazyVim's integration list. Supplies six of the seven
       -- `RainbowDelimiter*` groups from Latte's own palette; `Pink` is ours and

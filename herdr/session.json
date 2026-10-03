@@ -6,9 +6,9 @@
       "custom_name": "config",
       "identity_cwd": "/Users/sinhlhvn/.config",
       "public_pane_numbers": {
-        "5": 3,
-        "3": 1,
-        "4": 2
+        "1": 1,
+        "2": 2,
+        "3": 3
       },
       "next_public_pane_number": 4,
       "public_tab_numbers": [
@@ -21,50 +21,56 @@
         {
           "custom_name": null,
           "layout": {
-            "Pane": 3
+            "Pane": 1
           },
           "panes": {
-            "3": {
-              "cwd": "/Users/sinhlhvn/.config"
-            }
-          },
-          "zoomed": false,
-          "focused": 3,
-          "root_pane": 3
-        },
-        {
-          "custom_name": "2.claude",
-          "layout": {
-            "Pane": 4
-          },
-          "panes": {
-            "4": {
+            "1": {
               "cwd": "/Users/sinhlhvn/.config",
               "agent_session": {
                 "source": "herdr:claude",
                 "agent": "claude",
                 "kind": "id",
-                "value": "a8ab7b22-d57d-4f34-a9c2-e7ad2384f707"
+                "value": "d1682201-d6a4-49a4-9adc-3e43525d649d"
               }
             }
           },
           "zoomed": false,
-          "focused": 4,
-          "root_pane": 4
+          "focused": 1,
+          "root_pane": 1
+        },
+        {
+          "custom_name": "2.claude",
+          "layout": {
+            "Pane": 2
+          },
+          "panes": {
+            "2": {
+              "cwd": "/Users/sinhlhvn/.config/nvim",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "e61fdf02-480b-4a89-ac37-909554c0d77f"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 2,
+          "root_pane": 2
         },
         {
           "custom_name": "3.cmd",
           "layout": {
-            "Pane": 5
+            "Pane": 3
           },
           "panes": {
-            "5": {
+            "3": {
               "cwd": "/Users/sinhlhvn/Developer/websocket"
             }
           },
           "zoomed": false,
-          "focused": 5,
-          "root_pane": 5
+          "focused": 3,
+          "root_pane": 3
         }
       ],
       "active_tab": 0
@@ -74,8 +80,178 @@
       "custom_name": "websocket",
       "identity_cwd": "/Users/sinhlhvn/Developer/websocket",
       "public_pane_numbers": {
-        "6": 1,
-        "7": 2
+        "6": 4,
+        "5": 2,
+        "4": 1
+      },
+      "next_public_pane_number": 5,
+      "public_tab_numbers": [
+        1,
+        2,
+        4
+      ],
+      "next_public_tab_number": 5,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 4
+          },
+          "panes": {
+            "4": {
+              "cwd": "/Users/sinhlhvn/Developer/websocket"
+            }
+          },
+          "zoomed": false,
+          "focused": 4,
+          "root_pane": 4
+        },
+        {
+          "custom_name": "2.claude",
+          "layout": {
+            "Pane": 5
+          },
+          "panes": {
+            "5": {
+              "cwd": "/Users/sinhlhvn/Developer/websocket",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "a2552ab4-592d-4f84-8b2a-a1dd3a1c44ba"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 5,
+          "root_pane": 5
+        },
+        {
+          "custom_name": "3.claude",
+          "layout": {
+            "Pane": 6
+          },
+          "panes": {
+            "6": {
+              "cwd": "/Users/sinhlhvn/Developer/websocket",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "47190cc2-6f10-40f0-a98f-b03b9af379ca"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 6,
+          "root_pane": 6
+        }
+      ],
+      "active_tab": 1
+    },
+    {
+      "id": "w16",
+      "custom_name": "vault",
+      "identity_cwd": "/Users/sinhlhvn/Developer/obsidian-vault",
+      "public_pane_numbers": {
+        "7": 1
+      },
+      "next_public_pane_number": 2,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 7
+          },
+          "panes": {
+            "7": {
+              "cwd": "/Users/sinhlhvn/Developer/obsidian-vault"
+            }
+          },
+          "zoomed": false,
+          "focused": 7,
+          "root_pane": 7
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w17",
+      "custom_name": "athena",
+      "identity_cwd": "/Users/sinhlhvn/Developer/athena-go",
+      "public_pane_numbers": {
+        "8": 1
+      },
+      "next_public_pane_number": 2,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 8
+          },
+          "panes": {
+            "8": {
+              "cwd": "/Users/sinhlhvn/Developer/athena-go"
+            }
+          },
+          "zoomed": false,
+          "focused": 8,
+          "root_pane": 8
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w18",
+      "custom_name": "jira",
+      "identity_cwd": "/Users/sinhlhvn/Developer/jira",
+      "public_pane_numbers": {
+        "9": 1
+      },
+      "next_public_pane_number": 2,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 9
+          },
+          "panes": {
+            "9": {
+              "cwd": "/Users/sinhlhvn/Developer/jira",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "3632f853-4afc-4ac7-b41a-b6bfe2c8b1de"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 9,
+          "root_pane": 9
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w19",
+      "custom_name": "stt",
+      "identity_cwd": "/Users/sinhlhvn/Developer/euterpe",
+      "public_pane_numbers": {
+        "10": 1,
+        "11": 2
       },
       "next_public_pane_number": 3,
       "public_tab_numbers": [
@@ -87,39 +263,85 @@
         {
           "custom_name": null,
           "layout": {
-            "Pane": 6
+            "Pane": 10
           },
           "panes": {
-            "6": {
-              "cwd": "/Users/sinhlhvn/Developer/websocket"
+            "10": {
+              "cwd": "/Users/sinhlhvn/Developer/euterpe"
             }
           },
           "zoomed": false,
-          "focused": 6,
-          "root_pane": 6
+          "focused": 10,
+          "root_pane": 10
         },
         {
           "custom_name": "2.claude",
           "layout": {
-            "Pane": 7
+            "Pane": 11
           },
           "panes": {
-            "7": {
-              "cwd": "/Users/sinhlhvn/Developer/websocket",
+            "11": {
+              "cwd": "/Users/sinhlhvn/Developer/euterpe",
               "agent_session": {
                 "source": "herdr:claude",
                 "agent": "claude",
                 "kind": "id",
-                "value": "b4013159-9a87-405b-bbd7-7426e4f537b6"
+                "value": "358fbabb-008b-4e75-827b-101b4d097422"
               }
             }
           },
           "zoomed": false,
-          "focused": 7,
-          "root_pane": 7
+          "focused": 11,
+          "root_pane": 11
         }
       ],
       "active_tab": 0
+    },
+    {
+      "id": "w1A",
+      "custom_name": "mnemosyne",
+      "identity_cwd": "/Users/sinhlhvn/Developer/mnemosyne-go",
+      "public_pane_numbers": {
+        "12": 1,
+        "13": 2
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1,
+        2
+      ],
+      "next_public_tab_number": 3,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 12
+          },
+          "panes": {
+            "12": {
+              "cwd": "/Users/sinhlhvn/Developer/mnemosyne-go"
+            }
+          },
+          "zoomed": false,
+          "focused": 12,
+          "root_pane": 12
+        },
+        {
+          "custom_name": "3.kubectl",
+          "layout": {
+            "Pane": 13
+          },
+          "panes": {
+            "13": {
+              "cwd": "/Users/sinhlhvn/Developer"
+            }
+          },
+          "zoomed": false,
+          "focused": 13,
+          "root_pane": 13
+        }
+      ],
+      "active_tab": 1
     }
   ],
   "active": 0,
