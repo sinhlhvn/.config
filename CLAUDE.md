@@ -41,7 +41,7 @@ There is no project-wide build, test, or run step — these are static config fi
 - `git/ignore` and `raycast/` exist on disk and are gitignored. `git/ignore` is the user's global gitignore — git picks it up automatically because it sits at the XDG default path (`~/.config/git/ignore`), *not* via `core.excludesFile`, which is unset.
 - `htop/` is gitignored and currently empty; there is no `htoprc` here.
 - `install.sh` (tracked, despite its position in this list) installs the external tools the tracked configs call by name (`--check` reports what's missing and exits 1, `--dry-run` prints the brew commands, `--all` includes optional extras). When a config starts depending on a new binary, add a row to its tool table. It is untracked but not ignored.
-- `mcp-atlassian/` and `openvpn-csocvpn/` are untracked and not ignored.
+- `mcp-atlassian/` (Jira/Confluence tokens in `.env`) and `openvpn-csocvpn/` (VPN private key) are gitignored because they hold credentials. Never commit them: GitHub push protection rejects the push.
 
 ## Known cruft
 

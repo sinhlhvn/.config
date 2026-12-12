@@ -22,7 +22,7 @@ This repository is the user's `~/.config` directory. Only a subset is version-co
 ## Tooling and leftovers
 
 - `install.sh` (tracked) installs the external tools the tracked configs call by name (`--check` reports what is missing and exits 1, `--dry-run` prints the brew commands, `--all` adds optional extras). When a config starts depending on a new binary, add a row to its tool table.
-- `mcp-atlassian/` and `openvpn-csocvpn/` are untracked and unignored.
+- `mcp-atlassian/` and `openvpn-csocvpn/` hold credentials (API tokens, a VPN private key) and are gitignored; never commit them.
 - `.DS_Store`, `.nvimlog`, and `nvim/.nvimlog` are tracked but should not be; do not treat them as configuration.
 
 ## Validation

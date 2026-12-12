@@ -3,3 +3,5 @@ git/*
 raycast/*
 herdr/session-snapshots/*
 *.log
+mcp-atlassian/
+openvpn-csocvpn/
