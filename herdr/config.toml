@@ -38,11 +38,29 @@ edit_scrollback = "prefix+e"        # scrollback -> nvim (thay tmux copy-mode)
 # agent-centric
 next_agent       = "prefix+a"
 previous_agent   = "prefix+shift+a"
-focus_agent      = "prefix+alt+1..9"
+# Shift, not alt, and not a bare number. Both of the obvious choices are taken:
+#   * prefix+alt+1..9 — the form Herdr's own commented default suggests, but
+#     AeroSpace binds alt-1..6 to its workspaces as a global hotkey, so macOS
+#     consumes the keystroke before Herdr sees it and agents 1-6 are
+#     unreachable.
+#   * prefix+1..9 — that is `switch_tab`, written out explicitly below.
+#
+# `herdr config check` reports a collision only when *both* sides are written
+# in this file; it stays silent when the other side is an unwritten default and
+# just disables it. That is why the tab bindings below are spelled out.
+focus_agent      = "prefix+shift+1..9"
 goto             = "prefix+g"
 workspace_picker = "prefix+w"
 
-# tab ordering
+# tab navigation. These three are Herdr's defaults, restated rather than
+# changed: written out, they take part in the duplicate-binding check, so
+# anything added later that lands on them fails `herdr config check` instead of
+# silently turning one of them off.
+previous_tab = "prefix+p"
+next_tab     = "prefix+n"
+switch_tab   = "prefix+1..9"
+
+# tab ordering (moves the tab, does not change focus)
 move_tab_previous = "prefix+shift+left"
 move_tab_next     = "prefix+shift+right"
 

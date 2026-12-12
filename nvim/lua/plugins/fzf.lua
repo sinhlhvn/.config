@@ -1,5 +1,10 @@
 return {
   "ibhagwan/fzf-lua",
+  keys = {
+    -- The fzf extra loads after diffview.lua and would take `<leader>gd`
+    -- (FzfLua git_diff); release it so the Diffview toggle owns the key.
+    { "<leader>gd", false },
+  },
   opts = function(_, opts)
     opts.keymap = opts.keymap or {}
     opts.keymap.builtin = vim.tbl_extend("force", opts.keymap.builtin or {}, {

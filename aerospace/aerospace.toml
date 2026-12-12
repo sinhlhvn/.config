@@ -1,0 +1,223 @@
+# AeroSpace — tiling window manager for macOS.
+#
+# AeroSpace reads the first of:  ~/.aerospace.toml
+#                                ~/.config/aerospace/aerospace.toml   <- this file
+# The second path is hardcoded, NOT $XDG_CONFIG_HOME, so this works only
+# because ~/.config happens to be where this repo lives. Don't "fix" it by
+# setting XDG_CONFIG_HOME somewhere else and expecting this to follow.
+#
+# Validate after editing:  aerospace reload-config --dry-run --no-gui --warnings-as-errors
+# Full reference:          https://nikitabobko.github.io/AeroSpace/guide
+
+# 2 is the highest version this release accepts. It is what makes the explicit
+# persistent-workspaces list below legal; under version 1 that key is rejected.
+config-version = 2
+
+start-at-login = true
+
+# Takes effect only after one manual reload, since the currently-loaded config
+# is the one that decides whether to watch the file.
+auto-reload-config = true
+
+after-startup-command = []
+on-mode-changed = []
+
+# ---------------------------------------------------------------------------
+# Tree behaviour
+# ---------------------------------------------------------------------------
+# Both left at AeroSpace's defaults on purpose: they keep the window tree from
+# accumulating single-child and same-orientation containers, which is what
+# makes 'focus left/right' stay predictable after a lot of splitting. Turn them
+# off only if you want to hand-build nested layouts.
+enable-normalization-flatten-containers = true
+enable-normalization-opposite-orientation-for-nested-containers = true
+
+default-root-container-layout = 'tiles'
+# 'auto' = horizontal split on a wide monitor, vertical on a tall/rotated one.
+default-root-container-orientation = 'auto'
+
+accordion-padding = 30
+
+# macOS "Hide Application" (cmd-h) removes a window from the tiling tree, so it
+# vanishes rather than tiles and you have to go find it in the Dock. true here
+# unhides such apps automatically, which effectively disables the feature.
+automatically-unhide-macos-hidden-apps = true
+
+focus-follows-mouse.enabled = false
+# Without this, focusing another monitor by keyboard leaves the pointer behind,
+# so the next scroll or click lands on the monitor you just left.
+on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
+
+key-mapping.preset = 'qwerty'
+
+# ---------------------------------------------------------------------------
+# Workspaces
+# ---------------------------------------------------------------------------
+# The shipped default declares all 31 workspaces and binds alt-a..alt-z to
+# them, which burns most of the Option layer and leaves you with empty
+# workspaces you never chose. Six named-by-purpose workspaces plus four spare
+# ones instead; add more here and in [mode.main.binding] together.
+#
+#   1 term   2 web   3 db   4 api   5 chat   6 scratch   7 8 9 0 spare
+persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"]
+
+# ---------------------------------------------------------------------------
+# Gaps
+# ---------------------------------------------------------------------------
+gaps.inner.horizontal = 8
+gaps.inner.vertical   = 8
+gaps.outer.left       = 8
+gaps.outer.right      = 8
+gaps.outer.top        = 8
+gaps.outer.bottom     = 8
+
+# ---------------------------------------------------------------------------
+# Window rules
+# ---------------------------------------------------------------------------
+# Modern form: 'if' is a test expression, per `man aerospace-test`. The older
+# if.app-id / if.app-name-regex-substring subkeys still work but are soft
+# deprecated upstream. Interpolation variables: %{app-bundle-id}, %{app-name},
+# %{window-title}, and others listed in that man page.
+#
+# Each callback stops after the first match unless check-further-callbacks is
+# set, so put the narrow rules above the broad ones.
+on-window-detected = [
+    # Both of these refuse to resize, so tiling them only reserves a pane they
+    # will not fill.
+    #
+    # System Settings is capped at 757px wide and ignores the Accessibility
+    # resize entirely. Measured on a 3360x1890 display, pane width 3344:
+    #
+    #   tiled                     757x1844
+    #   aerospace fullscreen      757x1844   (unchanged)
+    #   macos-native-fullscreen   757x1843   (unchanged)
+    #   Postman, same pane       3344x1843   (a normal window fills it)
+    #
+    # So `alt-f` on System Settings can never do anything: AeroSpace sets its
+    # fullscreen flag and asks macOS to resize, the app declines, and the
+    # command still reports success. Floating it is the honest outcome — do not
+    # "fix" this by deleting the rule, that only adds 2587px of dead space.
+    #
+    # OpenVPN Connect is a menu-bar (LSUIElement) app whose window is a panel
+    # rather than a document window, and behaves the same way.
+    { if = 'test %{app-bundle-id} = com.apple.systempreferences', run = 'layout floating' },
+    { if = 'test %{app-bundle-id} = org.openvpn.client.app',      run = 'layout floating' },
+
+    # DBeaver (Eclipse/SWT) opens every dialog — "Connection lost", connection
+    # editor, preferences, confirm boxes — as a new window, so the workspace-3
+    # route below used to yank each dialog to 3 even when the main window was
+    # elsewhere. Only the main window's title starts with "DBeaver <version>";
+    # anything else is a dialog: float it and leave it on the workspace it
+    # opened on, i.e. next to its parent.
+    { if = 'test %{app-bundle-id} = org.jkiss.dbeaver.core.product && test-not %{window-title} ~= "^DBeaver"', run = 'layout floating' },
+
+    # Route apps to the workspace named for them above. Delete any line here if
+    # you would rather place that app by hand — these fire on every new window.
+    { if = 'test %{app-bundle-id} = com.github.wez.wezterm',            run = 'move-node-to-workspace 1' },
+    { if = 'test %{app-bundle-id} = com.google.Chrome',                 run = 'move-node-to-workspace 2' },
+    { if = 'test %{app-bundle-id} = com.apple.Safari',                  run = 'move-node-to-workspace 2' },
+    { if = 'test %{app-bundle-id} = org.jkiss.dbeaver.core.product',    run = 'move-node-to-workspace 3' },
+    { if = 'test %{app-bundle-id} = com.postmanlabs.mac',               run = 'move-node-to-workspace 4' },
+    { if = 'test %{app-bundle-id} = com.anthropic.claudefordesktop',    run = 'move-node-to-workspace 5' },
+]
+
+# Uncomment and adjust once you actually run two monitors; patterns are matched
+# as case-insensitive regex substrings, or 'main' / 'secondary' / 'built-in'.
+# [workspace-to-monitor-force-assignment]
+#     1 = 'main'
+#     2 = 'main'
+#     5 = 'secondary'
+
+# ---------------------------------------------------------------------------
+# Bindings — main mode
+# ---------------------------------------------------------------------------
+# 'alt' is Option. Option is also how macOS types –, ¿, œ and friends, so every
+# binding here costs you that character. If you type accented or symbol-heavy
+# text, switch these to 'ctrl-alt' rather than fighting it later.
+[mode.main.binding]
+
+    # alt-shift-enter, not alt-enter: WezTerm sets
+    # send_composed_key_when_left_alt_is_pressed = false so left Option is Meta,
+    # and Option+Enter is how you insert a newline in Claude Code and Codex. A
+    # global hotkey on alt-enter wins over the focused app, so binding it here
+    # would make that newline impossible to type.
+    alt-shift-enter = 'exec-and-forget open -na /Applications/WezTerm.app'
+
+    # Layout
+    alt-slash = 'layout tiles horizontal vertical'      # cycle tile orientation
+    alt-comma = 'layout accordion horizontal vertical'  # cycle accordion
+    alt-f = 'fullscreen'
+    alt-shift-f = 'layout floating tiling'              # untile just this window
+
+    # Focus / move within a workspace
+    alt-h = 'focus left'
+    alt-j = 'focus down'
+    alt-k = 'focus up'
+    alt-l = 'focus right'
+
+    alt-shift-h = 'move left'
+    alt-shift-j = 'move down'
+    alt-shift-k = 'move up'
+    alt-shift-l = 'move right'
+
+    # Resize. 'smart' picks width or height from the parent's orientation.
+    alt-minus = 'resize smart -50'
+    alt-equal = 'resize smart +50'
+
+    # Monitors
+    alt-ctrl-h = 'focus-monitor --wrap-around left'
+    alt-ctrl-l = 'focus-monitor --wrap-around right'
+    alt-ctrl-shift-h = 'move-node-to-monitor --wrap-around --focus-follows-window left'
+    alt-ctrl-shift-l = 'move-node-to-monitor --wrap-around --focus-follows-window right'
+
+    # Workspaces
+    alt-1 = 'workspace 1'
+    alt-2 = 'workspace 2'
+    alt-3 = 'workspace 3'
+    alt-4 = 'workspace 4'
+    alt-5 = 'workspace 5'
+    alt-6 = 'workspace 6'
+    alt-7 = 'workspace 7'
+    alt-8 = 'workspace 8'
+    alt-9 = 'workspace 9'
+    alt-0 = 'workspace 0'
+
+    alt-shift-1 = 'move-node-to-workspace --focus-follows-window 1'
+    alt-shift-2 = 'move-node-to-workspace --focus-follows-window 2'
+    alt-shift-3 = 'move-node-to-workspace --focus-follows-window 3'
+    alt-shift-4 = 'move-node-to-workspace --focus-follows-window 4'
+    alt-shift-5 = 'move-node-to-workspace --focus-follows-window 5'
+    alt-shift-6 = 'move-node-to-workspace --focus-follows-window 6'
+    alt-shift-7 = 'move-node-to-workspace --focus-follows-window 7'
+    alt-shift-8 = 'move-node-to-workspace --focus-follows-window 8'
+    alt-shift-9 = 'move-node-to-workspace --focus-follows-window 9'
+    alt-shift-0 = 'move-node-to-workspace --focus-follows-window 0'
+
+    alt-tab = 'workspace-back-and-forth'
+    alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
+
+    alt-shift-semicolon = 'mode service'
+
+[[on-window-detected]]
+if.app-id = 'com.apple.systempreferences'
+run = 'layout floating'
+# ---------------------------------------------------------------------------
+# Bindings — service mode
+# ---------------------------------------------------------------------------
+# Rare, destructive or fiddly operations, kept behind alt-shift-; so they can
+# use bare letters without spending an Option combo. Every binding returns to
+# main mode, so the mode is never somewhere you get stuck; esc also reloads.
+[mode.service.binding]
+    esc = ['reload-config', 'mode main']
+    r = ['flatten-workspace-tree', 'mode main']        # reset a mangled layout
+    b = ['balance-sizes', 'mode main']
+    f = ['layout floating tiling', 'mode main']
+    backspace = ['close-all-windows-but-current', 'mode main']
+
+    # Merge the focused window into its neighbour's container, which is how you
+    # build a nested split deliberately.
+    alt-shift-h = ['join-with left', 'mode main']
+    alt-shift-j = ['join-with down', 'mode main']
+    alt-shift-k = ['join-with up', 'mode main']
+    alt-shift-l = ['join-with right', 'mode main']
+

@@ -2,13 +2,117 @@
   "version": 3,
   "workspaces": [
     {
-      "id": "w14",
+      "id": "w1V",
       "custom_name": "config",
       "identity_cwd": "/Users/sinhlhvn/.config",
       "public_pane_numbers": {
-        "1": 1,
-        "2": 2,
-        "3": 3
+        "17": 2,
+        "1": 1
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1,
+        2
+      ],
+      "next_public_tab_number": 3,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 1
+          },
+          "panes": {
+            "1": {
+              "cwd": "/Users/sinhlhvn/.config"
+            }
+          },
+          "zoomed": false,
+          "focused": 1,
+          "root_pane": 1
+        },
+        {
+          "custom_name": "2.claude",
+          "layout": {
+            "Pane": 17
+          },
+          "panes": {
+            "17": {
+              "cwd": "/Users/sinhlhvn/.config",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "851de594-6a60-42b1-a52e-701e159912e5"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 17,
+          "root_pane": 17
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w1W",
+      "custom_name": "personal",
+      "identity_cwd": "/Users/sinhlhvn/Developer/boardgames",
+      "public_pane_numbers": {
+        "2": 1,
+        "3": 2
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1,
+        2
+      ],
+      "next_public_tab_number": 3,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 2
+          },
+          "panes": {
+            "2": {
+              "cwd": "/Users/sinhlhvn/Developer/boardgames"
+            }
+          },
+          "zoomed": false,
+          "focused": 2,
+          "root_pane": 2
+        },
+        {
+          "custom_name": "2.claude",
+          "layout": {
+            "Pane": 3
+          },
+          "panes": {
+            "3": {
+              "cwd": "/Users/sinhlhvn/Developer/boardgames",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "e91bbdcc-9f2e-4d9a-8039-e4b639363c72"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 3,
+          "root_pane": 3
+        }
+      ],
+      "active_tab": 1
+    },
+    {
+      "id": "w1X",
+      "custom_name": "task-management",
+      "identity_cwd": "/Users/sinhlhvn/Developer/jira",
+      "public_pane_numbers": {
+        "5": 2,
+        "6": 3,
+        "4": 1
       },
       "next_public_pane_number": 4,
       "public_tab_numbers": [
@@ -21,85 +125,11 @@
         {
           "custom_name": null,
           "layout": {
-            "Pane": 1
-          },
-          "panes": {
-            "1": {
-              "cwd": "/Users/sinhlhvn/.config",
-              "agent_session": {
-                "source": "herdr:claude",
-                "agent": "claude",
-                "kind": "id",
-                "value": "d1682201-d6a4-49a4-9adc-3e43525d649d"
-              }
-            }
-          },
-          "zoomed": false,
-          "focused": 1,
-          "root_pane": 1
-        },
-        {
-          "custom_name": "2.claude",
-          "layout": {
-            "Pane": 2
-          },
-          "panes": {
-            "2": {
-              "cwd": "/Users/sinhlhvn/.config/nvim",
-              "agent_session": {
-                "source": "herdr:claude",
-                "agent": "claude",
-                "kind": "id",
-                "value": "e61fdf02-480b-4a89-ac37-909554c0d77f"
-              }
-            }
-          },
-          "zoomed": false,
-          "focused": 2,
-          "root_pane": 2
-        },
-        {
-          "custom_name": "3.cmd",
-          "layout": {
-            "Pane": 3
-          },
-          "panes": {
-            "3": {
-              "cwd": "/Users/sinhlhvn/Developer/websocket"
-            }
-          },
-          "zoomed": false,
-          "focused": 3,
-          "root_pane": 3
-        }
-      ],
-      "active_tab": 0
-    },
-    {
-      "id": "w15",
-      "custom_name": "websocket",
-      "identity_cwd": "/Users/sinhlhvn/Developer/websocket",
-      "public_pane_numbers": {
-        "6": 4,
-        "5": 2,
-        "4": 1
-      },
-      "next_public_pane_number": 5,
-      "public_tab_numbers": [
-        1,
-        2,
-        4
-      ],
-      "next_public_tab_number": 5,
-      "tabs": [
-        {
-          "custom_name": null,
-          "layout": {
             "Pane": 4
           },
           "panes": {
             "4": {
-              "cwd": "/Users/sinhlhvn/Developer/websocket"
+              "cwd": "/Users/sinhlhvn/Developer/jira"
             }
           },
           "zoomed": false,
@@ -113,12 +143,12 @@
           },
           "panes": {
             "5": {
-              "cwd": "/Users/sinhlhvn/Developer/websocket",
+              "cwd": "/Users/sinhlhvn/Developer/jira",
               "agent_session": {
                 "source": "herdr:claude",
                 "agent": "claude",
                 "kind": "id",
-                "value": "a2552ab4-592d-4f84-8b2a-a1dd3a1c44ba"
+                "value": "574b76dc-b66f-4fcb-9530-5550c1609695"
               }
             }
           },
@@ -133,13 +163,7 @@
           },
           "panes": {
             "6": {
-              "cwd": "/Users/sinhlhvn/Developer/websocket",
-              "agent_session": {
-                "source": "herdr:claude",
-                "agent": "claude",
-                "kind": "id",
-                "value": "47190cc2-6f10-40f0-a98f-b03b9af379ca"
-              }
+              "cwd": "/Users/sinhlhvn/Developer/jira"
             }
           },
           "zoomed": false,
@@ -150,8 +174,8 @@
       "active_tab": 1
     },
     {
-      "id": "w16",
-      "custom_name": "vault",
+      "id": "w1Y",
+      "custom_name": "ai-all-in-one",
       "identity_cwd": "/Users/sinhlhvn/Developer/obsidian-vault",
       "public_pane_numbers": {
         "7": 1
@@ -180,17 +204,19 @@
       "active_tab": 0
     },
     {
-      "id": "w17",
-      "custom_name": "athena",
-      "identity_cwd": "/Users/sinhlhvn/Developer/athena-go",
+      "id": "w1Z",
+      "custom_name": "vault",
+      "identity_cwd": "/Users/sinhlhvn/Developer/obsidian-vault",
       "public_pane_numbers": {
-        "8": 1
+        "8": 1,
+        "9": 2
       },
-      "next_public_pane_number": 2,
+      "next_public_pane_number": 3,
       "public_tab_numbers": [
-        1
+        1,
+        2
       ],
-      "next_public_tab_number": 2,
+      "next_public_tab_number": 3,
       "tabs": [
         {
           "custom_name": null,
@@ -199,43 +225,21 @@
           },
           "panes": {
             "8": {
-              "cwd": "/Users/sinhlhvn/Developer/athena-go"
+              "cwd": "/Users/sinhlhvn/Developer/obsidian-vault"
             }
           },
           "zoomed": false,
           "focused": 8,
           "root_pane": 8
-        }
-      ],
-      "active_tab": 0
-    },
-    {
-      "id": "w18",
-      "custom_name": "jira",
-      "identity_cwd": "/Users/sinhlhvn/Developer/jira",
-      "public_pane_numbers": {
-        "9": 1
-      },
-      "next_public_pane_number": 2,
-      "public_tab_numbers": [
-        1
-      ],
-      "next_public_tab_number": 2,
-      "tabs": [
+        },
         {
-          "custom_name": null,
+          "custom_name": "2.cmd",
           "layout": {
             "Pane": 9
           },
           "panes": {
             "9": {
-              "cwd": "/Users/sinhlhvn/Developer/jira",
-              "agent_session": {
-                "source": "herdr:claude",
-                "agent": "claude",
-                "kind": "id",
-                "value": "3632f853-4afc-4ac7-b41a-b6bfe2c8b1de"
-              }
+              "cwd": "/Users/sinhlhvn/Developer/obsidian-vault/30-resources/k8s"
             }
           },
           "zoomed": false,
@@ -243,15 +247,15 @@
           "root_pane": 9
         }
       ],
-      "active_tab": 0
+      "active_tab": 1
     },
     {
-      "id": "w19",
-      "custom_name": "stt",
-      "identity_cwd": "/Users/sinhlhvn/Developer/euterpe",
+      "id": "w25",
+      "custom_name": "mnemosyne",
+      "identity_cwd": "/Users/sinhlhvn/Developer/mnemosyne-go",
       "public_pane_numbers": {
-        "10": 1,
-        "11": 2
+        "11": 2,
+        "10": 1
       },
       "next_public_pane_number": 3,
       "public_tab_numbers": [
@@ -267,7 +271,7 @@
           },
           "panes": {
             "10": {
-              "cwd": "/Users/sinhlhvn/Developer/euterpe"
+              "cwd": "/Users/sinhlhvn/Developer/mnemosyne-go"
             }
           },
           "zoomed": false,
@@ -281,12 +285,12 @@
           },
           "panes": {
             "11": {
-              "cwd": "/Users/sinhlhvn/Developer/euterpe",
+              "cwd": "/Users/sinhlhvn/Developer/mnemosyne-go",
               "agent_session": {
                 "source": "herdr:claude",
                 "agent": "claude",
                 "kind": "id",
-                "value": "358fbabb-008b-4e75-827b-101b4d097422"
+                "value": "8f631d71-3bc9-42e9-868f-e1ae91183afd"
               }
             }
           },
@@ -298,12 +302,42 @@
       "active_tab": 0
     },
     {
-      "id": "w1A",
-      "custom_name": "mnemosyne",
-      "identity_cwd": "/Users/sinhlhvn/Developer/mnemosyne-go",
+      "id": "w26",
+      "custom_name": null,
+      "identity_cwd": "/Users/sinhlhvn/Developer/airflow-product",
       "public_pane_numbers": {
-        "12": 1,
-        "13": 2
+        "12": 1
+      },
+      "next_public_pane_number": 2,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 12
+          },
+          "panes": {
+            "12": {
+              "cwd": "/Users/sinhlhvn/Developer/airflow-product"
+            }
+          },
+          "zoomed": false,
+          "focused": 12,
+          "root_pane": 12
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w27",
+      "custom_name": "athena",
+      "identity_cwd": "/Users/sinhlhvn/Developer/athena-go",
+      "public_pane_numbers": {
+        "13": 1,
+        "14": 2
       },
       "next_public_pane_number": 3,
       "public_tab_numbers": [
@@ -315,30 +349,88 @@
         {
           "custom_name": null,
           "layout": {
-            "Pane": 12
-          },
-          "panes": {
-            "12": {
-              "cwd": "/Users/sinhlhvn/Developer/mnemosyne-go"
-            }
-          },
-          "zoomed": false,
-          "focused": 12,
-          "root_pane": 12
-        },
-        {
-          "custom_name": "3.kubectl",
-          "layout": {
             "Pane": 13
           },
           "panes": {
             "13": {
-              "cwd": "/Users/sinhlhvn/Developer"
+              "cwd": "/Users/sinhlhvn/Developer/athena-go"
             }
           },
           "zoomed": false,
           "focused": 13,
           "root_pane": 13
+        },
+        {
+          "custom_name": "2.claude",
+          "layout": {
+            "Pane": 14
+          },
+          "panes": {
+            "14": {
+              "cwd": "/Users/sinhlhvn/Developer/athena-go",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "4b77f1ce-5715-4245-83e0-4f39f7c9ffa2"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 14,
+          "root_pane": 14
+        }
+      ],
+      "active_tab": 1
+    },
+    {
+      "id": "w28",
+      "custom_name": "artemis",
+      "identity_cwd": "/Users/sinhlhvn/Developer/artemis-go",
+      "public_pane_numbers": {
+        "15": 1,
+        "16": 2
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1,
+        2
+      ],
+      "next_public_tab_number": 3,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 15
+          },
+          "panes": {
+            "15": {
+              "cwd": "/Users/sinhlhvn/Developer/artemis-go"
+            }
+          },
+          "zoomed": false,
+          "focused": 15,
+          "root_pane": 15
+        },
+        {
+          "custom_name": "2.claude",
+          "layout": {
+            "Pane": 16
+          },
+          "panes": {
+            "16": {
+              "cwd": "/Users/sinhlhvn/Developer/artemis-go",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "0d11f888-6511-42b9-af14-cff1fb7abebe"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 16,
+          "root_pane": 16
         }
       ],
       "active_tab": 1
@@ -346,7 +438,7 @@
   ],
   "active": 0,
   "selected": 0,
-  "sidebar_width": 34,
-  "sidebar_section_split": 0.5,
+  "sidebar_width": null,
+  "sidebar_section_split": null,
   "collapsed_space_keys": []
 }

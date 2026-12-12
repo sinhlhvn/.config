@@ -1,3 +1,5 @@
 htop/*
 git/*
 raycast/*
+herdr/session-snapshots/*
+*.log

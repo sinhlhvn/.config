@@ -37,7 +37,15 @@ core=(
   # pickers and search used by LazyVim + the editor.fzf extra
   "formula|fzf|fzf|lazyvim.plugins.extras.editor.fzf"
   "formula|ripgrep|rg|fzf-lua live_grep"
-  "formula|fd|fd|fzf-lua files picker"
+  "formula|fd|fd|fzf-lua files picker; FZF_DEFAULT_COMMAND in zsh/interactive.zsh"
+
+  # the interactive shell (zsh/options.zsh, zsh/interactive.zsh)
+  "formula|eza|eza|zsh/interactive.zsh ls/ll/la/lt aliases and the Alt+C preview"
+  "formula|bat|bat|zsh/interactive.zsh cat alias and the Ctrl+T preview"
+  "formula|zoxide|zoxide|~/.zshrc: the z/zi jump commands"
+  "formula|starship|starship|~/.zshrc: the prompt"
+  "formula|zsh-autosuggestions|-|~/.zshrc; zsh/interactive.zsh binds its accept widget"
+  "formula|zsh-syntax-highlighting|-|~/.zshrc, sourced last"
 
   # called by name from tracked configs
   "formula|jq|jq|theme/apply-theme parses herdr api snapshot"
@@ -56,6 +64,12 @@ core=(
 
   # keyboard
   "cask|karabiner-elements|-|karabiner/karabiner.json (no CLI; detected as a cask)"
+
+  # window management
+  # Full tap path on purpose: the cask is not in homebrew-cask, so a bare
+  # 'aerospace' resolves only on a machine that already tapped nikitabobko/tap.
+  # The presence check still passes, because it looks for the binary first.
+  "cask|nikitabobko/tap/aerospace|aerospace|aerospace/aerospace.toml"
 
   # agent tooling with tracked config
   "formula|opencode|opencode|opencode/opencode.json"
@@ -230,6 +244,9 @@ print "    Mason then installs the nvim/lua/plugins/mason.lua list on next start
 print "  • gh: run 'gh auth login' (gh/hosts.yml holds the account, not the token)."
 print "  • Karabiner-Elements: grant Input Monitoring + Accessibility in"
 print "    System Settings > Privacy & Security before karabiner.json takes effect."
+print "  • AeroSpace: grant Accessibility in System Settings > Privacy &"
+print "    Security, then launch it once; aerospace/aerospace.toml sets"
+print "    start-at-login, so it is a one-time step."
 if (( want_optional )); then
   print "  • ollama: run 'ollama pull qwen3-coder:30b' to match opencode/opencode.json."
 fi
