@@ -58,7 +58,8 @@ key-mapping.preset = 'qwerty'
 # workspaces you never chose. Six named-by-purpose workspaces plus four spare
 # ones instead; add more here and in [mode.main.binding] together.
 #
-#   1 term   2 web   3 db   4 api   5 chat   6 scratch   7 8 9 0 spare
+#   1 term   2 web   3 db   4 api   5 chat + Chrome "Sinh (Work)"
+#   6 Chrome "Sinh"   7 8 9 0 spare
 persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"]
 
 # ---------------------------------------------------------------------------
@@ -114,6 +115,15 @@ on-window-detected = [
     # Route apps to the workspace named for them above. Delete any line here if
     # you would rather place that app by hand — these fire on every new window.
     { if = 'test %{app-bundle-id} = com.github.wez.wezterm',            run = 'move-node-to-workspace 1' },
+
+    # Chrome profiles share one bundle id; the only thing telling them apart is
+    # the profile name Chrome appends to every window title once more than one
+    # profile exists: "<page> - Google Chrome - Sinh (Work)". Anchored with $
+    # so "Sinh" doesn't also catch "Sinh (Work)". Parens are written as [(] [)]
+    # because a backslash would have to survive both TOML and AeroSpace's own
+    # quoting. Must stay above the plain Chrome rule: first match wins.
+    { if = 'test %{app-bundle-id} = com.google.Chrome && test %{window-title} ~= "Google Chrome - Sinh [(]Work[)]$"', run = 'move-node-to-workspace 5' },
+    { if = 'test %{app-bundle-id} = com.google.Chrome && test %{window-title} ~= "Google Chrome - Sinh$"',            run = 'move-node-to-workspace 6' },
     { if = 'test %{app-bundle-id} = com.google.Chrome',                 run = 'move-node-to-workspace 2' },
     { if = 'test %{app-bundle-id} = com.apple.Safari',                  run = 'move-node-to-workspace 2' },
     { if = 'test %{app-bundle-id} = org.jkiss.dbeaver.core.product',    run = 'move-node-to-workspace 3' },
@@ -198,9 +208,6 @@ on-window-detected = [
 
     alt-shift-semicolon = 'mode service'
 
-[[on-window-detected]]
-if.app-id = 'com.apple.systempreferences'
-run = 'layout floating'
 # ---------------------------------------------------------------------------
 # Bindings — service mode
 # ---------------------------------------------------------------------------
